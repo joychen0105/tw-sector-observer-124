@@ -1,0 +1,776 @@
+{
+  "market_benchmark": {
+    "date": "2026/12/22",
+    "weekday": "週二",
+    "updated": "12/23 12:14",
+    "close": 38667.49,
+    "volume_bn": 7260.05,
+    "d1": -2.16,
+    "d5": 7.11,
+    "d10": -0.79,
+    "d20": -3.63
+  },
+  "sub_sector_perf": {
+    "PCB 製造服務": {
+      "lead": "4/4",
+      "d1": 4.3,
+      "d5": 16.39,
+      "d10": 7.54,
+      "d20": 12.03
+    },
+    "機器人｜傳動與精密運動": {
+      "lead": "4/4",
+      "d1": 4.2,
+      "d5": 36.9,
+      "d10": 28.96,
+      "d20": 47.25
+    },
+    "企業軟體｜AI 與其他應用軟體": {
+      "lead": "4/4",
+      "d1": 3.8,
+      "d5": 15.56,
+      "d10": 15.99,
+      "d20": 25.48
+    },
+    "IC 設計｜MCU 與 DSP": {
+      "lead": "4/4",
+      "d1": 3.5,
+      "d5": 16.56,
+      "d10": 6.89,
+      "d20": 6.61
+    },
+    "網通設備（WiFi、寬頻、交換器）": {
+      "lead": "4/4",
+      "d1": 3.4,
+      "d5": 14.88,
+      "d10": 14.36,
+      "d20": 16.08
+    },
+    "IC 設計｜網通（有線、WiFi、藍牙）": {
+      "lead": "4/4",
+      "d1": 3.37,
+      "d5": 16.34,
+      "d10": 6.5,
+      "d20": 6.12
+    },
+    "工具機零組件與控制器": {
+      "lead": "4/4",
+      "d1": 3.3,
+      "d5": 15.16,
+      "d10": 18.99,
+      "d20": 19.59
+    },
+    "雲端與資安": {
+      "lead": "4/4",
+      "d1": 3.22,
+      "d5": 14.18,
+      "d10": 25.39,
+      "d20": 46.06
+    },
+    "軍工航太｜無人機與航太結構": {
+      "lead": "4/4",
+      "d1": 2.9,
+      "d5": 9.28,
+      "d10": 12.13,
+      "d20": 12.64
+    },
+    "矽智財（IP）": {
+      "lead": "4/4",
+      "d1": 2.89,
+      "d5": 18.91,
+      "d10": 26.5,
+      "d20": 37.85
+    },
+    "機器人｜人形機器人核心": {
+      "lead": "4/4",
+      "d1": 2.7,
+      "d5": 17.29,
+      "d10": 13.06,
+      "d20": 22.62
+    },
+    "類比半導體｜類比、電源與馬達感測 IC": {
+      "lead": "4/4",
+      "d1": 2.64,
+      "d5": 12.39,
+      "d10": 5.97,
+      "d20": 1.59
+    }
+  },
+  "inst_buy_top20": [
+    {
+      "rank": 1,
+      "sub_sector": "ASIC 委託設計與服務",
+      "cat": "② 人工智慧與算力大腦",
+      "count_ref": 6,
+      "flow_bn": 270.6
+    },
+    {
+      "rank": 2,
+      "sub_sector": "伺服器 ODM｜AI 伺服器 ODM、整機與關鍵零組件",
+      "cat": "⑥ 算力機櫃與光電網通",
+      "count_ref": 12,
+      "flow_bn": 231.9
+    },
+    {
+      "rank": 3,
+      "sub_sector": "晶圓代工",
+      "cat": "③ 晶圓製造與封測中樞",
+      "count_ref": 4,
+      "flow_bn": 207.8
+    },
+    {
+      "rank": 4,
+      "sub_sector": "記憶體｜模組與控制晶片",
+      "cat": "④ 周邊晶片與利基元件",
+      "count_ref": 11,
+      "flow_bn": 118.8
+    },
+    {
+      "rank": 5,
+      "sub_sector": "太空經濟｜地面設備與終端",
+      "cat": "⑦ 實體智慧與國防航太",
+      "count_ref": 9,
+      "flow_bn": 85.1
+    },
+    {
+      "rank": 6,
+      "sub_sector": "網通設備（WiFi、寬頻、交換器）",
+      "cat": "⑥ 算力機櫃與光電網通",
+      "count_ref": 34,
+      "flow_bn": 64.5
+    },
+    {
+      "rank": 7,
+      "sub_sector": "機櫃電源｜高階伺服器電源與 BBU",
+      "cat": "⑥ 算力機櫃與光電網通",
+      "count_ref": 11,
+      "flow_bn": 61.3
+    },
+    {
+      "rank": 8,
+      "sub_sector": "機器人｜傳動與精密運動",
+      "cat": "⑦ 實體智慧與國防航太",
+      "count_ref": 5,
+      "flow_bn": 56.2
+    },
+    {
+      "rank": 9,
+      "sub_sector": "電信、綠能與其他",
+      "cat": "⑬ 傳統化工與消費",
+      "count_ref": 52,
+      "flow_bn": 50.0
+    },
+    {
+      "rank": 10,
+      "sub_sector": "生技醫療（待細分）",
+      "cat": "⑨ 生技醫療",
+      "count_ref": 155,
+      "flow_bn": 48.0
+    },
+    {
+      "rank": 11,
+      "sub_sector": "矽智財（IP）",
+      "cat": "② 人工智慧與算力大腦",
+      "count_ref": 4,
+      "flow_bn": 39.0
+    },
+    {
+      "rank": 12,
+      "sub_sector": "貨櫃航運",
+      "cat": "⑪ 航運與運輸",
+      "count_ref": 3,
+      "flow_bn": 27.8
+    },
+    {
+      "rank": 13,
+      "sub_sector": "IC 設計｜網通（有線、WiFi、藍牙）",
+      "cat": "④ 周邊晶片與利基元件",
+      "count_ref": 8,
+      "flow_bn": 26.8
+    },
+    {
+      "rank": 14,
+      "sub_sector": "連接器｜伺服器與高速連接（含線材）",
+      "cat": "⑥ 算力機櫃與光電網通",
+      "count_ref": 15,
+      "flow_bn": 24.7
+    },
+    {
+      "rank": 15,
+      "sub_sector": "IC 通路",
+      "cat": "③ 晶圓製造與封測中樞",
+      "count_ref": 34,
+      "flow_bn": 23.7
+    },
+    {
+      "rank": 16,
+      "sub_sector": "伺服器 ODM｜機櫃機殼與機構",
+      "cat": "⑥ 算力機櫃與光電網通",
+      "count_ref": 21,
+      "flow_bn": 21.4
+    },
+    {
+      "rank": 17,
+      "sub_sector": "封測｜OSAT（含驅動 IC 與記憶體封測）",
+      "cat": "③ 晶圓製造與封測中樞",
+      "count_ref": 11,
+      "flow_bn": 21.0
+    },
+    {
+      "rank": 18,
+      "sub_sector": "重電與電網建設",
+      "cat": "① 底層能源與基礎設施",
+      "count_ref": 23,
+      "flow_bn": 20.5
+    },
+    {
+      "rank": 19,
+      "sub_sector": "廠務工程｜無塵室、機電統包與晶圓搬運",
+      "cat": "③ 晶圓製造與封測中樞",
+      "count_ref": 8,
+      "flow_bn": 17.3
+    },
+    {
+      "rank": 20,
+      "sub_sector": "太空經濟｜衛星零組件與射頻",
+      "cat": "⑦ 實體智慧與國防航太",
+      "count_ref": 7,
+      "flow_bn": 15.0
+    }
+  ],
+  "inst_sell_top20": [
+    {
+      "rank": 1,
+      "sub_sector": "金控（銀行為主）",
+      "cat": "⑫ 金融",
+      "count_ref": 10,
+      "flow_bn": -155.8
+    },
+    {
+      "rank": 2,
+      "sub_sector": "CCL 與基板材料",
+      "cat": "⑤ 高速訊號與電力載體",
+      "count_ref": 11,
+      "flow_bn": -78.7
+    },
+    {
+      "rank": 3,
+      "sub_sector": "ABF 載板",
+      "cat": "⑤ 高速訊號與電力載體",
+      "count_ref": 3,
+      "flow_bn": -77.4
+    },
+    {
+      "rank": 4,
+      "sub_sector": "PCB｜高階 PCB（AI 伺服器、HDI、網通板）",
+      "cat": "⑤ 高速訊號與電力載體",
+      "count_ref": 6,
+      "flow_bn": -58.5
+    },
+    {
+      "rank": 5,
+      "sub_sector": "CPO 與矽光子｜核心環節",
+      "cat": "⑥ 算力機櫃與光電網通",
+      "count_ref": 8,
+      "flow_bn": -40.6
+    },
+    {
+      "rank": 6,
+      "sub_sector": "PCB 上游材料｜玻纖布與銅箔",
+      "cat": "⑤ 高速訊號與電力載體",
+      "count_ref": 6,
+      "flow_bn": -34.1
+    },
+    {
+      "rank": 7,
+      "sub_sector": "伺服器散熱｜精密加工與均熱技術",
+      "cat": "⑥ 算力機櫃與光電網通",
+      "count_ref": 4,
+      "flow_bn": -18.8
+    },
+    {
+      "rank": 8,
+      "sub_sector": "石化與傳統化工",
+      "cat": "⑬ 傳統化工與消費",
+      "count_ref": 50,
+      "flow_bn": -15.8
+    },
+    {
+      "rank": 9,
+      "sub_sector": "矽晶圓",
+      "cat": "③ 晶圓製造與封測中樞",
+      "count_ref": 6,
+      "flow_bn": -14.9
+    },
+    {
+      "rank": 10,
+      "sub_sector": "PCB｜一般硬板與中小型 PCB",
+      "cat": "⑤ 高速訊號與電力載體",
+      "count_ref": 13,
+      "flow_bn": -13.4
+    },
+    {
+      "rank": 11,
+      "sub_sector": "PCB 設備與耗材",
+      "cat": "⑤ 高速訊號與電力載體",
+      "count_ref": 14,
+      "flow_bn": -11.0
+    },
+    {
+      "rank": 12,
+      "sub_sector": "工具機零組件與控制器",
+      "cat": "⑬ 傳統化工與消費",
+      "count_ref": 4,
+      "flow_bn": -9.8
+    },
+    {
+      "rank": 13,
+      "sub_sector": "銀行",
+      "cat": "⑫ 金融",
+      "count_ref": 9,
+      "flow_bn": -9.6
+    },
+    {
+      "rank": 14,
+      "sub_sector": "測試介面｜ATE、先進封裝測試與量測",
+      "cat": "③ 晶圓製造與封測中樞",
+      "count_ref": 7,
+      "flow_bn": -9.5
+    },
+    {
+      "rank": 15,
+      "sub_sector": "測試介面｜探針卡與測試載板",
+      "cat": "③ 晶圓製造與封測中樞",
+      "count_ref": 5,
+      "flow_bn": -8.9
+    },
+    {
+      "rank": 16,
+      "sub_sector": "百貨、零售與貿易",
+      "cat": "⑬ 傳統化工與消費",
+      "count_ref": 38,
+      "flow_bn": -5.4
+    },
+    {
+      "rank": 17,
+      "sub_sector": "光學鏡頭與影像模組",
+      "cat": "⑦ 實體智慧與國防航太",
+      "count_ref": 17,
+      "flow_bn": -5.2
+    },
+    {
+      "rank": 18,
+      "sub_sector": "企業軟體",
+      "cat": "⑧ 數位經濟與前沿科技",
+      "count_ref": 35,
+      "flow_bn": -4.4
+    },
+    {
+      "rank": 19,
+      "sub_sector": "橡膠、輪胎與塑膠製品",
+      "cat": "⑬ 傳統化工與消費",
+      "count_ref": 26,
+      "flow_bn": -3.8
+    },
+    {
+      "rank": 20,
+      "sub_sector": "工具機整機",
+      "cat": "⑬ 傳統化工與消費",
+      "count_ref": 13,
+      "flow_bn": -2.8
+    }
+  ],
+  "stock_flow_buy": [
+    {
+      "rank": 1,
+      "ticker": "2454",
+      "name": "聯發科",
+      "sub_sector": "ASIC 委託設計與服務",
+      "cat_id": "②",
+      "cat_name": "人工智慧與算力大腦",
+      "flow_bn": 200.0
+    },
+    {
+      "rank": 2,
+      "ticker": "2330",
+      "name": "台積電",
+      "sub_sector": "晶圓代工",
+      "cat_id": "③",
+      "cat_name": "晶圓製造與封測中樞",
+      "flow_bn": 182.4
+    },
+    {
+      "rank": 3,
+      "ticker": "2317",
+      "name": "鴻海",
+      "sub_sector": "伺服器 ODM｜AI 伺服器 ODM、整機與關鍵零組件",
+      "cat_id": "⑥",
+      "cat_name": "算力機櫃與光電網通",
+      "flow_bn": 87.3
+    },
+    {
+      "rank": 4,
+      "ticker": "6285",
+      "name": "啟碁",
+      "sub_sector": "太空經濟｜地面設備與終端",
+      "cat_id": "⑦",
+      "cat_name": "實體智慧與國防航太",
+      "flow_bn": 85.9
+    },
+    {
+      "rank": 5,
+      "ticker": "3260",
+      "name": "威剛",
+      "sub_sector": "記憶體｜模組與控制晶片",
+      "cat_id": "④",
+      "cat_name": "周邊晶片與利基元件",
+      "flow_bn": 52.8
+    },
+    {
+      "rank": 6,
+      "ticker": "2308",
+      "name": "台達電",
+      "sub_sector": "機櫃電源｜高階伺服器電源與 BBU",
+      "cat_id": "⑥",
+      "cat_name": "算力機櫃與光電網通",
+      "flow_bn": 42.0
+    },
+    {
+      "rank": 7,
+      "ticker": "2049",
+      "name": "上銀",
+      "sub_sector": "機器人｜傳動與精密運動",
+      "cat_id": "⑦",
+      "cat_name": "實體智慧與國防航太",
+      "flow_bn": 41.8
+    },
+    {
+      "rank": 8,
+      "ticker": "3661",
+      "name": "世芯-KY",
+      "sub_sector": "ASIC 委託設計與服務",
+      "cat_id": "②",
+      "cat_name": "人工智慧與算力大腦",
+      "flow_bn": 36.4
+    },
+    {
+      "rank": 9,
+      "ticker": "3529",
+      "name": "力旺",
+      "sub_sector": "矽智財（IP）",
+      "cat_id": "②",
+      "cat_name": "人工智慧與算力大腦",
+      "flow_bn": 35.6
+    },
+    {
+      "rank": 10,
+      "ticker": "2451",
+      "name": "創見",
+      "sub_sector": "記憶體｜模組與控制晶片",
+      "cat_id": "④",
+      "cat_name": "周邊晶片與利基元件",
+      "flow_bn": 32.9
+    },
+    {
+      "rank": 11,
+      "ticker": "6669",
+      "name": "緯穎",
+      "sub_sector": "伺服器 ODM｜AI 伺服器 ODM、整機與關鍵零組件",
+      "cat_id": "⑥",
+      "cat_name": "算力機櫃與光電網通",
+      "flow_bn": 31.4
+    },
+    {
+      "rank": 12,
+      "ticker": "2382",
+      "name": "廣達",
+      "sub_sector": "伺服器 ODM｜AI 伺服器 ODM、整機與關鍵零組件",
+      "cat_id": "⑥",
+      "cat_name": "算力機櫃與光電網通",
+      "flow_bn": 31.4
+    },
+    {
+      "rank": 13,
+      "ticker": "2345",
+      "name": "智邦",
+      "sub_sector": "網通設備（WiFi、寬頻、交換器）",
+      "cat_id": "⑥",
+      "cat_name": "算力機櫃與光電網通",
+      "flow_bn": 29.9
+    },
+    {
+      "rank": 14,
+      "ticker": "6446",
+      "name": "藥華藥",
+      "sub_sector": "生技醫療（待細分）",
+      "cat_id": "⑨",
+      "cat_name": "生技醫療",
+      "flow_bn": 28.6
+    }
+  ],
+  "stock_flow_sell": [
+    {
+      "rank": 1,
+      "ticker": "2891",
+      "name": "中信金",
+      "sub_sector": "金控（銀行為主）",
+      "cat_id": "⑫",
+      "cat_name": "金融",
+      "flow_bn": -101.8
+    },
+    {
+      "rank": 2,
+      "ticker": "3037",
+      "name": "欣興",
+      "sub_sector": "ABF 載板",
+      "cat_id": "⑤",
+      "cat_name": "高速訊號與電力載體",
+      "flow_bn": -55.3
+    },
+    {
+      "rank": 3,
+      "ticker": "2313",
+      "name": "華通",
+      "sub_sector": "PCB｜高階 PCB（AI 伺服器、HDI、網通板）",
+      "cat_id": "⑤",
+      "cat_name": "高速訊號與電力載體",
+      "flow_bn": -43.3
+    },
+    {
+      "rank": 4,
+      "ticker": "2383",
+      "name": "台光電",
+      "sub_sector": "CCL 與基板材料",
+      "cat_id": "⑤",
+      "cat_name": "高速訊號與電力載體",
+      "flow_bn": -42.4
+    },
+    {
+      "rank": 5,
+      "ticker": "6213",
+      "name": "聯茂",
+      "sub_sector": "CCL 與基板材料",
+      "cat_id": "⑤",
+      "cat_name": "高速訊號與電力載體",
+      "flow_bn": -35.6
+    },
+    {
+      "rank": 6,
+      "ticker": "3081",
+      "name": "聯亞",
+      "sub_sector": "CPO 與矽光子｜核心環節",
+      "cat_id": "⑥",
+      "cat_name": "算力機櫃與光電網通",
+      "flow_bn": -27.5
+    },
+    {
+      "rank": 7,
+      "ticker": "2890",
+      "name": "永豐金",
+      "sub_sector": "金控（銀行為主）",
+      "cat_id": "⑫",
+      "cat_name": "金融",
+      "flow_bn": -26.8
+    },
+    {
+      "rank": 8,
+      "ticker": "2880",
+      "name": "華南金",
+      "sub_sector": "金控（銀行為主）",
+      "cat_id": "⑫",
+      "cat_name": "金融",
+      "flow_bn": -21.6
+    },
+    {
+      "rank": 9,
+      "ticker": "2886",
+      "name": "兆豐金",
+      "sub_sector": "金控（銀行為主）",
+      "cat_id": "⑫",
+      "cat_name": "金融",
+      "flow_bn": -19.8
+    },
+    {
+      "rank": 10,
+      "ticker": "1303",
+      "name": "南亞",
+      "sub_sector": "石化與傳統化工",
+      "cat_id": "⑬",
+      "cat_name": "傳統化工與消費",
+      "flow_bn": -18.4
+    },
+    {
+      "rank": 11,
+      "ticker": "2408",
+      "name": "南亞科",
+      "sub_sector": "記憶體｜原廠與利基型 IC",
+      "cat_id": "④",
+      "cat_name": "周邊晶片與利基元件",
+      "flow_bn": -18.3
+    },
+    {
+      "rank": 12,
+      "ticker": "1802",
+      "name": "台玻",
+      "sub_sector": "PCB 上游材料｜玻纖布與銅箔",
+      "cat_id": "⑤",
+      "cat_name": "高速訊號與電力載體",
+      "flow_bn": -17.5
+    },
+    {
+      "rank": 13,
+      "ticker": "6223",
+      "name": "旺矽",
+      "sub_sector": "測試介面｜探針卡與測試載板",
+      "cat_id": "③",
+      "cat_name": "晶圓製造與封測中樞",
+      "flow_bn": -17.1
+    },
+    {
+      "rank": 14,
+      "ticker": "3189",
+      "name": "景碩",
+      "sub_sector": "ABF 載板",
+      "cat_id": "⑤",
+      "cat_name": "高速訊號與電力載體",
+      "flow_bn": -16.8
+    }
+  ],
+  "stock_snapshots": {
+    "1519": {
+      "close": 603,
+      "d1": -2.58,
+      "exchange": "上市",
+      "earnings_call": "2026/12/16",
+      "mops": [
+        {
+          "date": "12/18",
+          "time": "13:33",
+          "title": "澄清115年12月18日經濟日報內容"
+        },
+        {
+          "date": "12/11",
+          "time": "17:25",
+          "title": "本公司受邀參加國票綜合證券辦理法人說明會"
+        },
+        {
+          "date": "11/16",
+          "time": "16:21",
+          "title": "代子公司華城匯百貨(股)公司公告大直商場裝修工程發包事宜。"
+        },
+        {
+          "date": "11/10",
+          "time": "16:58",
+          "title": "本公司為子公司提供背書保證，依公開發行公司資金貸與及背書保證處理準則第25條第一項規定"
+        },
+        {
+          "date": "11/10",
+          "time": "16:57",
+          "title": "公告本公司115年第3季合併財務報告業經提報董事會通過"
+        }
+      ]
+    },
+    "2049": {
+      "exchange": "上市",
+      "lead": "4/4",
+      "d1": 7.45,
+      "d5": 50.0,
+      "d10": 31.94,
+      "d20": 50.55
+    },
+    "4576": {
+      "exchange": "上市",
+      "lead": "3/4",
+      "d1": 2.09,
+      "d5": 46.31,
+      "d10": 36.56,
+      "d20": 78.37
+    },
+    "2233": {
+      "exchange": "上市",
+      "lead": "2/4",
+      "d1": 9.82,
+      "d5": 31.97,
+      "d10": 32.54,
+      "d20": 36.21
+    },
+    "4540": {
+      "exchange": "上市",
+      "lead": "0/4",
+      "d1": 0.9,
+      "d5": 33.0,
+      "d10": 26.27,
+      "d20": 46.78
+    },
+    "1536": {
+      "exchange": "上市",
+      "lead": "0/4",
+      "d1": 0.74,
+      "d5": 23.22,
+      "d10": 17.51,
+      "d20": 24.35
+    },
+    "2316": {
+      "exchange": "上市",
+      "lead": "4/4",
+      "d1": 9.77,
+      "d5": 25.32,
+      "d10": 20.16,
+      "d20": 35.19
+    },
+    "5469": {
+      "exchange": "上市",
+      "lead": "0/4",
+      "d1": 2.18,
+      "d5": 11.94,
+      "d10": 0.0,
+      "d20": -1.26
+    },
+    "6191": {
+      "exchange": "上市",
+      "lead": "0/4",
+      "d1": 0.94,
+      "d5": 11.92,
+      "d10": 2.46,
+      "d20": 2.18
+    },
+    "2454": {
+      "close": 3730,
+      "d1": -2.61,
+      "exchange": "上市",
+      "inst": {
+        "date": "2026-12-22",
+        "d1_total": 6.99,
+        "d1_foreign": 20.81,
+        "d1_trust": -13.39,
+        "d5_total": 200.04,
+        "d5_foreign": 237.51,
+        "d5_trust": -61.22,
+        "d20_total": 49.76,
+        "d20_foreign": 67.74,
+        "d20_trust": -39.7,
+        "turnover_bn": 308.4,
+        "momentum_label": "加速流入",
+        "momentum_desc": "每天平均：近 5 日買 40.0 億，近 20 日買 2.5 億",
+        "streak_label": "連買 5 天",
+        "d5_breakdown": [
+          {
+            "label": "外資",
+            "val": 237.49
+          },
+          {
+            "label": "投信",
+            "val": -61.22
+          },
+          {
+            "label": "自營商",
+            "val": 23.76
+          }
+        ],
+        "trust_cum_bn": 327.55,
+        "major_holder_date": "2026-12-18",
+        "major_holder_note": "畫面區間 9 週（10/22～12/18）：400 張以上大戶持股維持約 71% 水準，1,000 張以上維持約 61% 水準。"
+      }
+    }
+  }
+}
