@@ -1,0 +1,48 @@
+name: Daily Taiwan Stock Update (124 Sectors + 60D History)
+
+on:
+  schedule:
+    # 台灣時間 (UTC+8) 週一至週五 16:00 與 16:40 各執行一次
+    - cron: "0 8 * * 1-5"
+    - cron: "40 8 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: "回補日曆天數（0 表示自動判斷：首次自動補齊約 60 個交易日）"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  update-market-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch TWSE / TPEx / TDCC post-close & 60D history
+        run: |
+          BACKFILL="${{ github.event.inputs.backfill_days || '0' }}"
+          python3 scripts/fetch_daily.py --backfill-days "$BACKFILL"
+
+      - name: Commit updated data files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/history.json data/compare_history.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update 124-sector & 60D compare data ($(TZ=Asia/Taipei date +%Y-%m-%d))"
+            git push
+          fi
