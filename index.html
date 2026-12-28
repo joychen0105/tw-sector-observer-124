@@ -89,6 +89,7 @@
           <button type="button" data-tab="observer" class="nav-btn active px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">產業觀測</button>
           <button type="button" data-tab="flow" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">產業動態</button>
           <button type="button" data-tab="stocks" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">個股動態</button>
+          <button type="button" data-tab="ai2027" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">2027 AI 應用</button>
           <button type="button" data-tab="directory" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">①～⑬ 分類目錄</button>
           <button type="button" data-tab="watchlist" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white flex items-center gap-1.5">
             自選清單
@@ -140,7 +141,7 @@
             </select>
             <div class="inline-flex rounded-lg border border-[#D8CEB8] bg-[#FAF6EE] p-0.5 text-xs">
               <button id="obs-scope-measured" type="button" class="px-2.5 py-1 rounded-md font-semibold bg-[#103744] text-[#FAF6EE] transition">12/22 實測數據</button>
-              <button id="obs-scope-all" type="button" class="px-2.5 py-1 rounded-md font-medium text-[#5B666C] hover:text-[#103744] transition">全部 118 細產業</button>
+              <button id="obs-scope-all" type="button" class="px-2.5 py-1 rounded-md font-medium text-[#5B666C] hover:text-[#103744] transition">全部 130 細產業</button>
             </div>
             <div class="relative">
               <input id="obs-search" type="text" placeholder="搜尋股票、代號或細產業..." class="text-sm bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg pl-3 pr-7 py-1.5 w-48 sm:w-56 focus:outline-none focus:border-[#103744]" />
@@ -159,6 +160,7 @@
             </select>
             <button id="btn-expand-all" type="button" class="text-xs px-2.5 py-1.5 rounded-lg border border-[#D8CEB8] bg-white hover:bg-[#FAF6EE] text-[#1F2A30] font-medium transition">全部展開</button>
             <button id="btn-collapse-all" type="button" class="text-xs px-2.5 py-1.5 rounded-lg border border-[#D8CEB8] bg-white hover:bg-[#FAF6EE] text-[#1F2A30] font-medium transition">全部收合</button>
+            <button id="btn-open-compare" type="button" class="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-lg bg-[#103744] hover:bg-[#194A5A] text-[#FAF6EE] font-semibold border border-[#D7AD63]/50 shadow-sm transition"><span>▶</span><span>比較圖 ＆ 趨勢影片</span></button>
           </div>
         </div>
 
@@ -375,6 +377,51 @@
       </div>
     </section>
 
+
+    <!-- TAB: 2027 AI 應用（Allen 產業觀察） -->
+    <section id="view-ai2027" class="tab-view hidden space-y-5">
+      <!-- Allen 宣言與核心架構卡 -->
+      <div class="rounded-2xl bg-[#103744] text-[#FAF6EE] p-5 sm:p-6 shadow-sm border border-[#1E4F5E]">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#1C5568] text-[#7DD3FC] text-xs font-semibold tracking-wide">2027 起｜AI 產業觀察</span>
+            <span class="text-xs text-[#BFD3D9]">資料整理：2026/12/25 · Allen 產業觀察</span>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-[#FAF6EE]/10 text-[#FAF6EE]">6 大應用領域 · 60 筆觀察（46 檔去重台股，已納入第 ⑭ 大類）</span>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white">從算力建設走向 AI 應用擴散：尋找下一階段市場主流候選</h2>
+        <div class="mt-3 grid grid-cols-1 lg:grid-cols-2 gap-4 text-sm leading-relaxed text-[#E3EEF2]">
+          <p>過去幾年，AI 投資主要集中於算力與資料中心建設。隨著模型能力提升、推論成本下降，以及企業對效率與自動化的需求增加，AI 的商業機會有望進一步擴散至企業軟體、資安、邊緣運算、智慧製造、機器人與智慧醫療等領域。</p>
+          <p>2027 年起，我會特別關注那些從試驗導入走向規模部署、開始產生持續收入，而且相關業務已足以帶動整體獲利成長的企業。當營運證據改善，同時出現獲利預期上修與產業相對強勢，這些族群就具備成為下一階段市場重要主流的條件。</p>
+        </div>
+        <div class="mt-4 pt-4 border-t border-[#1E4F5E] grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+          <div class="bg-[#0B2A35] rounded-xl px-4 py-3">
+            <div class="text-[#94B8C4] font-medium mb-1.5">2027 起重點關注進程</div>
+            <div class="flex flex-wrap items-center gap-2 font-semibold text-white">
+              <span class="px-2.5 py-1 rounded-lg bg-[#164A5B]">試驗導入</span>
+              <span class="text-[#7DD3FC]">→</span>
+              <span class="px-2.5 py-1 rounded-lg bg-[#164A5B]">規模部署</span>
+              <span class="text-[#7DD3FC]">→</span>
+              <span class="px-2.5 py-1 rounded-lg bg-[#0D9488] text-white">持續收入（帶動整體獲利成長）</span>
+            </div>
+          </div>
+          <div class="bg-[#0B2A35] rounded-xl px-4 py-3">
+            <div class="text-[#94B8C4] font-medium mb-1.5">成為市場重要主流的三個交會條件</div>
+            <div class="flex flex-wrap items-center gap-2 font-semibold text-[#FDE68A]">
+              <span class="px-2.5 py-1 rounded-lg bg-[#1E3A46] border border-[#F59E0B]/40">1. 營運證據改善</span>
+              <span class="px-2.5 py-1 rounded-lg bg-[#1E3A46] border border-[#F59E0B]/40">2. 獲利預期上修</span>
+              <span class="px-2.5 py-1 rounded-lg bg-[#1E3A46] border border-[#F59E0B]/40">3. 產業相對強勢</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 大領域切換按鈕列 -->
+      <div id="ai2027-domain-tabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5"></div>
+
+      <!-- 單一領域詳細名單卡 -->
+      <div id="ai2027-detail-card" class="bg-white rounded-2xl border border-[#E5DEC9] shadow-sm overflow-hidden"></div>
+    </section>
   </main>
 
   <!-- Footer -->
@@ -432,6 +479,111 @@
   </div>
 
   <!-- Toast -->
+
+  <!-- Comparison Chart & Trend Video Modal -->
+  <div id="compare-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-[#FAF6EE] border border-[#D8CEB8] rounded-2xl shadow-2xl w-full max-w-[1160px] max-h-[94vh] flex flex-col overflow-hidden">
+      <!-- Top Dark Teal Bar -->
+      <div class="bg-[#103744] text-[#FAF6EE] px-4 py-3 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span class="font-bold text-sm sm:text-base tracking-wide truncate" id="cmp-title">子產業、個股比較</span>
+          <span class="hidden md:inline text-xs text-[#C6D8DE] truncate" id="cmp-subtitle">走勢比較（起點歸零，含族群平均 vs 加權指數）</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <!-- Period Quick Pills -->
+          <div class="inline-flex items-center rounded-full bg-white/10 p-0.5 text-xs">
+            <button type="button" data-cmp-range="5" class="cmp-range-btn px-2.5 py-1 rounded-full text-[#DCE7EA] hover:text-white transition">近 5 日</button>
+            <button type="button" data-cmp-range="10" class="cmp-range-btn px-2.5 py-1 rounded-full text-[#DCE7EA] hover:text-white transition">近 10 日</button>
+            <button type="button" data-cmp-range="20" class="cmp-range-btn px-2.5 py-1 rounded-full text-[#DCE7EA] hover:text-white transition">近 20 日</button>
+            <button type="button" data-cmp-range="all" class="cmp-range-btn px-2.5 py-1 rounded-full bg-[#FAF6EE] text-[#103744] font-semibold transition">全部區間</button>
+          </div>
+          <!-- Date Range Dropdowns -->
+          <div class="hidden sm:inline-flex items-center gap-1 bg-white/10 rounded-full px-2.5 py-1 text-xs">
+            <select id="cmp-start-date" class="bg-transparent text-[#FAF6EE] focus:outline-none cursor-pointer"></select>
+            <span class="text-[#C6D8DE]">～</span>
+            <select id="cmp-end-date" class="bg-transparent text-[#FAF6EE] focus:outline-none cursor-pointer"></select>
+          </div>
+          <!-- Mode Switch -->
+          <div class="inline-flex items-center rounded-full bg-white/10 p-0.5 text-xs">
+            <button type="button" id="cmp-mode-return" class="px-2.5 py-1 rounded-full bg-[#FAF6EE] text-[#103744] font-semibold transition">漲幅比較</button>
+            <button type="button" id="cmp-mode-rank" class="px-2.5 py-1 rounded-full text-[#DCE7EA] hover:text-white transition">排名比較</button>
+          </div>
+          <button id="btn-close-compare" type="button" class="w-7 h-7 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-sm ml-1" aria-label="關閉比較圖">✕</button>
+        </div>
+      </div>
+
+      <!-- Second Control Bar (Chips + Video Trigger + Preset Switcher) -->
+      <div class="bg-white border-b border-[#E5DEC9] px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 shrink-0">
+        <div class="flex flex-wrap items-center gap-1.5 flex-1 min-w-[220px]">
+          <div id="cmp-chips" class="flex flex-wrap items-center gap-1.5"></div>
+          <span class="text-[#D8CEB8] mx-0.5">|</span>
+          <button id="cmp-toggle-avg" type="button" class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#103744] bg-[#103744] text-[#FAF6EE] font-medium transition">
+            <span class="w-2 h-2 rounded-full bg-[#E6C27A]"></span>族群平均
+          </button>
+          <button id="cmp-toggle-taiex" type="button" class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#5B666C] bg-[#F4F2EC] text-[#1F2A30] font-medium transition">
+            <span class="w-2 h-2 rounded-full bg-[#4B5563]"></span>加權指數
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <select id="cmp-preset-select" class="text-xs bg-[#FAF6EE] border border-[#D8CEB8] rounded-full px-3 py-1.5 text-[#1F2A30] focus:outline-none focus:border-[#103744]">
+            <option value="robot_motion">族群：機器人｜傳動與精密運動（11/26～12/21）</option>
+            <option value="netcom_wifi">族群：網通設備（WiFi、寬頻、交換器）（12/09～12/21）</option>
+          </select>
+          <select id="cmp-add-sector" class="text-xs bg-white border border-[#D8CEB8] rounded-full px-2.5 py-1.5 text-[#1F2A30] focus:outline-none focus:border-[#103744]">
+            <option value="">＋ 加入其他族群比較</option>
+            <option value="robot_motion">加入：機器人｜傳動與精密運動（族群平均）</option>
+            <option value="netcom_wifi">加入：網通設備（族群平均）</option>
+          </select>
+          <div class="relative">
+            <input id="cmp-stock-search" type="text" autocomplete="off" placeholder="＋ 輸入股號或名稱加入個股..." class="text-xs bg-white border border-[#D8CEB8] rounded-full px-3 py-1.5 w-48 sm:w-52 text-[#1F2A30] focus:outline-none focus:border-[#103744]" />
+            <div id="cmp-stock-dropdown" class="hidden absolute right-0 top-full mt-1 z-30 w-72 max-h-64 overflow-y-auto bg-white border border-[#D8CEB8] rounded-xl shadow-xl py-1 text-xs"></div>
+          </div>
+          <button id="btn-play-video" type="button" class="inline-flex items-center gap-1.5 text-xs px-3.5 py-1.5 rounded-full bg-[#103744] hover:bg-[#194A5A] text-[#FAF6EE] font-semibold shadow-sm transition">
+            <span id="btn-play-video-icon">▶</span>
+            <span id="btn-play-video-text">產生影片</span>
+          </button>
+          <a id="btn-download-video" href="#" download="trend_race.webm" class="hidden inline-flex items-center gap-1.5 text-xs px-3.5 py-1.5 rounded-full bg-[#C83E37] hover:bg-[#A9322C] text-white font-semibold shadow-sm transition">
+            <span>⬇</span><span id="btn-download-video-text">下載影片</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Main Chart / Video Canvas Stage -->
+      <div class="flex-1 overflow-y-auto px-3 sm:px-4 py-3 space-y-2.5">
+        <div class="relative bg-white rounded-xl border border-[#E5DEC9] shadow-sm overflow-hidden">
+          <div id="cmp-video-status" class="hidden absolute top-3 left-3 z-10 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#103744]/90 text-[#FAF6EE] text-xs font-medium shadow">
+            <span id="cmp-rec-dot" class="w-2 h-2 rounded-full bg-[#E15249] animate-pulse"></span>
+            <span id="cmp-rec-text">錄製趨勢路徑動畫中...</span>
+          </div>
+          <canvas id="cmp-canvas" class="w-full block cursor-crosshair"></canvas>
+          <div id="cmp-tooltip" class="hidden pointer-events-none absolute z-20 bg-[#103744]/95 text-[#FAF6EE] text-xs rounded-xl px-3 py-2 shadow-lg border border-[#D7AD63]/40 min-w-[170px]"></div>
+        </div>
+
+        <!-- Bottom Range Scrubber -->
+        <div class="bg-white rounded-xl border border-[#E5DEC9] px-4 py-2.5 space-y-1.5">
+          <div class="flex items-center justify-between text-[11px] text-[#667278]">
+            <span>時間區間微調（拖曳起迄點即時歸零重算）</span>
+            <span id="cmp-range-label" class="font-semibold text-[#103744] tabular-nums"></span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+            <label class="flex items-center gap-2 text-xs text-[#5B666C]">
+              <span class="shrink-0 w-10">起日</span>
+              <input id="cmp-slider-start" type="range" min="0" max="17" value="0" class="w-full accent-[#103744] cursor-pointer" />
+            </label>
+            <label class="flex items-center gap-2 text-xs text-[#5B666C]">
+              <span class="shrink-0 w-10">迄日</span>
+              <input id="cmp-slider-end" type="range" min="1" max="18" value="18" class="w-full accent-[#103744] cursor-pointer" />
+            </label>
+          </div>
+          <p id="cmp-footer-note" class="text-[11px] text-[#7D888E]">
+            本預覽內建兩組 2026/11～12 月真實逐日累積數據供體驗「比較圖」與「▶ 產生影片（瀏覽器端即時錄製下載）」；部署至 GitHub 後，130 細產業與 665 檔台股皆會由每日排程自動補齊歷史序列。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="hidden fixed bottom-5 right-5 z-50 bg-[#103744] text-[#FAF6EE] text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg border border-[#D7AD63]/40"></div>
 
   <script>
@@ -666,7 +818,7 @@
 
       const tbody = document.getElementById("obs-tbody");
       if (!filtered.length) {
-        tbody.innerHTML = `<tr><td colspan="7" class="py-10 text-center text-[#667278]">找不到符合條件的細產業或個股，請調整篩選條件或切換至「全部 118 細產業」。</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="7" class="py-10 text-center text-[#667278]">找不到符合條件的細產業或個股，請調整篩選條件或切換至「全部 130 細產業」。</td></tr>`;
         applyColumnVisibility();
         return;
       }
@@ -1231,7 +1383,7 @@
     // ==================== TAB SWITCHING ====================
     function switchTab(tab) {
       state.activeTab = tab;
-      ["observer", "flow", "stocks", "directory", "watchlist"].forEach(t => {
+      ["observer", "flow", "stocks", "ai2027", "directory", "watchlist"].forEach(t => {
         document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tab);
       });
       document.querySelectorAll("[data-tab]").forEach(btn => {
@@ -1242,6 +1394,7 @@
       if (tab === "stocks") renderStocks();
       if (tab === "directory") renderDirectory();
       if (tab === "watchlist") renderWatchlist();
+      if (tab === "ai2027") renderAi2027();
     }
 
     // ==================== EVENT WIRING ====================
@@ -1266,6 +1419,8 @@
         saveFavs();
         if (state.activeTab === "observer") renderObserver();
         if (state.activeTab === "watchlist") renderWatchlist();
+          ensureAllenTaxonomyCategory();
+          renderAi2027();
         return;
       }
 
@@ -1561,12 +1716,1401 @@
       });
     }
 
+
+    // =========================================================================
+    // Comparison Chart & Animated Trend Path Video Engine (Grounded Daily Data)
+    // =========================================================================
+    const COMPARE_PRESETS = {
+      robot_motion: {
+        title: "機器人｜傳動與精密運動",
+        dates: ["11/25", "11/26", "11/27", "11/30", "12/01", "12/02", "12/03", "12/04", "12/07", "12/08", "12/09", "12/10", "12/11", "12/14", "12/15", "12/16", "12/17", "12/18", "12/21"],
+        fullDates: ["2026/11/25", "2026/11/26", "2026/11/27", "2026/11/30", "2026/12/01", "2026/12/02", "2026/12/03", "2026/12/04", "2026/12/07", "2026/12/08", "2026/12/09", "2026/12/10", "2026/12/11", "2026/12/14", "2026/12/15", "2026/12/16", "2026/12/17", "2026/12/18", "2026/12/21"],
+        taiex: [0.0, 0.2, 2.6, 5.5, 5.8, 6.3, 6.1, 2.2, -0.6, -0.9, -1.0, -3.2, -5.7, -6.5, -6.9, -4.2, -2.1, -0.5, 0.9],
+        series: [
+          { id: "4576", name: "大銀微系統", color: "#2563EB", values: [0.0, -0.7, 3.1, 13.2, 22.4, 27.7, 31.6, 31.0, 29.3, 31.9, 38.1, 38.3, 29.0, 25.2, 28.6, 41.3, 55.3, 69.3, 76.2] },
+          { id: "4540", name: "全球傳動",   color: "#EA580C", values: [0.0, -0.5, 3.5, 11.4, 15.8, 21.0, 24.2, 20.0, 18.3, 20.3, 24.4, 24.0, 15.8, 13.7, 16.0, 23.5, 35.7, 46.4, 50.7] },
+          { id: "2049", name: "上銀",       color: "#16A34A", values: [0.0, -0.4, 3.7, 9.8,  9.3,  8.5,  10.6, 10.7, 10.9, 12.0, 13.2, 10.1, -1.0, -1.0, -2.0, 10.3, 20.6, 31.7, 38.3] },
+          { id: "1536", name: "和大",       color: "#9333EA", values: [0.0, 0.7,  6.1, 12.2, 12.3, 12.7, 12.6, 8.8,  8.3,  9.4,  12.2, 11.7, 5.9,  5.4,  7.2,  14.6, 22.5, 26.6, 28.5] },
+          { id: "2233", name: "宇隆",       color: "#0891B2", values: [0.0, -0.1, -2.0, 7.8, 11.7, 13.2, 13.2, 6.2,  1.8,  -1.8, 5.3,  6.5,  -1.4, 2.1,  4.8,  11.3, 21.4, 25.4, 24.2] }
+        ]
+      },
+      netcom_wifi: {
+        title: "網通設備（WiFi、寬頻、交換器）",
+        dates: ["12/08", "12/09", "12/10", "12/11", "12/14", "12/15", "12/16", "12/17", "12/18", "12/21"],
+        fullDates: ["2026/12/08", "2026/12/09", "2026/12/10", "2026/12/11", "2026/12/14", "2026/12/15", "2026/12/16", "2026/12/17", "2026/12/18", "2026/12/21"],
+        taiex: [0.0, 0.3, -1.9, -4.4, -5.3, -5.6, -2.9, -0.7, 0.8, 2.3],
+        series: [
+          { id: "3698", name: "鑫永洋", color: "#2563EB", values: [0.0, 3.1, 11.6, 22.5, 34.6, 48.0, 62.8, 77.6, 88.6, 92.6] },
+          { id: "3558", name: "神準",   color: "#DC2626", values: [0.0, 2.3, 1.2,  -0.8, 1.7,  1.7,  4.2,  12.1, 23.0, 29.1] },
+          { id: "3704", name: "合勤控", color: "#16A34A", values: [0.0, 2.4, 3.2,  4.5,  8.5,  10.1, 15.5, 18.0, 21.5, 27.6] },
+          { id: "3596", name: "智易",   color: "#EA580C", values: [0.0, 2.0, 3.3,  3.2,  3.5,  3.9,  8.0,  12.2, 18.0, 25.0] },
+          { id: "6263", name: "普萊德", color: "#9333EA", values: [0.0, 2.6, 3.0,  3.1,  5.7,  4.2,  6.5,  11.0, 17.7, 23.7] },
+          { id: "5388", name: "中磊",   color: "#0891B2", values: [0.0, 1.8, -1.9, -1.7, 3.9,  5.3,  8.4,  10.6, 16.4, 22.4] },
+          { id: "6142", name: "友勁",   color: "#CA8A04", values: [0.0, -0.1, -2.3, -0.9, -0.1, 9.8, 20.1, 22.5, 20.5, 22.4] },
+          { id: "4906", name: "正文",   color: "#DB2777", values: [0.0, 2.2, 1.5,  -2.2, -3.0, -1.7, 0.2,  5.2,  9.3,  14.8] },
+          { id: "2345", name: "智邦",   color: "#4F46E5", values: [0.0, 0.7, -2.7, -4.9, -2.5, 2.6,  6.1,  10.8, 10.8, 10.8] }
+        ]
+      }
+    };
+
+    const cmpState = {
+      presetKey: "robot_motion",
+      startIdx: 0,
+      endIdx: 18,
+      mode: "return", // "return" | "rank"
+      showTaiex: true,
+      showAvg: true,
+      hiddenIds: new Set(),
+      removedIds: new Set(),
+      extraItems: [],
+      hoverXIdx: -1,
+      isAnimating: false,
+      animRaf: null,
+      mediaRecorder: null,
+      recordedUrl: null
+    };
+
+
+    // Unified cross-preset lookup for all 14 grounded daily series
+    const EXTRA_PALETTE = ["#2563EB", "#EA580C", "#16A34A", "#9333EA", "#0891B2", "#DC2626", "#CA8A04", "#DB2777", "#4F46E5", "#0D9488", "#B45309", "#7C3AED"];
+
+    function buildGroundedStockCatalog() {
+      const map = {};
+      Object.entries(COMPARE_PRESETS).forEach(([pkey, preset]) => {
+        preset.series.forEach(s => {
+          const dateMap = {};
+          preset.dates.forEach((d, idx) => { dateMap[d] = s.values[idx]; });
+          map[s.id] = {
+            id: s.id,
+            name: s.name,
+            color: s.color,
+            presetKey: pkey,
+            presetTitle: preset.title,
+            dates: preset.dates,
+            dateMap
+          };
+        });
+      });
+      return map;
+    }
+
+    let GROUNDED_DAILY_MAP = buildGroundedStockCatalog();
+    let IS_LIVE_COMPARE_HISTORY = false;
+
+    function getPresetAvgDateMap(pkey) {
+      const p = COMPARE_PRESETS[pkey];
+      if (!p) return null;
+      const dateMap = {};
+      p.dates.forEach((d, idx) => {
+        const sum = p.series.reduce((acc, s) => acc + s.values[idx], 0);
+        dateMap[d] = Number((sum / p.series.length).toFixed(2));
+      });
+      return dateMap;
+    }
+
+    function getAllTaxonomyStocksFlat() {
+      const seen = new Map();
+      // Put grounded daily stocks first
+      Object.values(GROUNDED_DAILY_MAP).forEach(g => {
+        seen.set(g.id, { ticker: g.id, name: g.name, sub_sector: g.presetTitle, hasDaily: true });
+      });
+      (TAXONOMY.categories || []).forEach(cat => {
+        (cat.sub_sectors || []).forEach(sub => {
+          (sub.constituents || []).forEach(c => {
+            if (!seen.has(c.ticker)) {
+              seen.set(c.ticker, { ticker: c.ticker, name: c.name, sub_sector: sub.sub_sector, hasDaily: false });
+            }
+          });
+        });
+      });
+      return Array.from(seen.values());
+    }
+
+    function addExtraItemToCompare(item) {
+      // item: { id, name, color, kind: "stock"|"sector", dateMap }
+      stopCompareVideo();
+      cmpState.removedIds.delete(item.id);
+      cmpState.hiddenIds.delete(item.id);
+      const preset = getCmpPreset();
+      const inPreset = preset.series.some(s => s.id === item.id);
+      if (!inPreset && !cmpState.extraItems.some(x => x.id === item.id)) {
+        cmpState.extraItems.push(item);
+        // Auto-adjust startIdx to the first overlapping date if needed
+        const firstOverlap = preset.dates.findIndex(d => item.dateMap[d] !== undefined);
+        if (firstOverlap > cmpState.startIdx && firstOverlap < preset.dates.length - 1) {
+          cmpState.startIdx = firstOverlap;
+          showToast(`已加入「${item.name}」（區間自動對齊至共同交易日 ${preset.fullDates[firstOverlap]} 起）`);
+        } else {
+          showToast(`已加入「${item.name}」至比較圖`);
+        }
+      } else {
+        showToast(`已顯示「${item.name}」`);
+      }
+      renderCompareControls();
+      renderCompareChart();
+    }
+
+    function getCmpPreset() {
+      return COMPARE_PRESETS[cmpState.presetKey] || COMPARE_PRESETS.robot_motion;
+    }
+
+    function rebaseSeries(rawVals, sIdx, eIdx) {
+      const baseFactor = 1 + (rawVals[sIdx] || 0) / 100;
+      const out = [];
+      for (let i = sIdx; i <= eIdx; i++) {
+        const curFactor = 1 + (rawVals[i] || 0) / 100;
+        out.push(Number((((curFactor / baseFactor) - 1) * 100).toFixed(2)));
+      }
+      return out;
+    }
+
+    function computeCmpPlotData() {
+      const preset = getCmpPreset();
+      const s = Math.max(0, Math.min(cmpState.startIdx, preset.dates.length - 2));
+      const e = Math.max(s + 1, Math.min(cmpState.endIdx, preset.dates.length - 1));
+      const dates = preset.dates.slice(s, e + 1);
+      const fullDates = preset.fullDates.slice(s, e + 1);
+      const len = dates.length;
+
+      const activeStocks = preset.series
+        .filter(item => !cmpState.removedIds.has(item.id) && !cmpState.hiddenIds.has(item.id))
+        .map(item => ({
+          id: item.id,
+          name: item.name,
+          color: item.color,
+          kind: "stock",
+          values: rebaseSeries(item.values, s, e)
+        }));
+
+      const extraLines = (cmpState.extraItems || [])
+        .filter(ex => !cmpState.removedIds.has(ex.id) && !cmpState.hiddenIds.has(ex.id))
+        .map(ex => {
+          const rawSlice = preset.dates.map(d => ex.dateMap[d]);
+          // Ensure valid start value; if start date missing, find first available inside [s..e]
+          let baseVal = rawSlice[s];
+          if (baseVal === undefined) {
+            for (let i = s; i <= e; i++) {
+              if (rawSlice[i] !== undefined) { baseVal = rawSlice[i]; break; }
+            }
+          }
+          if (baseVal === undefined) return null;
+          const baseFactor = 1 + baseVal / 100;
+          const vals = [];
+          let lastValid = baseVal;
+          for (let i = s; i <= e; i++) {
+            const v = rawSlice[i] !== undefined ? rawSlice[i] : lastValid;
+            lastValid = v;
+            vals.push(Number((((1 + v / 100) / baseFactor - 1) * 100).toFixed(2)));
+          }
+          return {
+            id: ex.id,
+            name: ex.name,
+            color: ex.color,
+            kind: ex.kind === "sector" ? "stock" : "stock",
+            values: vals
+          };
+        })
+        .filter(Boolean);
+
+      const lines = [...activeStocks, ...extraLines];
+
+      if (cmpState.showAvg && activeStocks.length > 0) {
+        const avgVals = [];
+        for (let i = 0; i < len; i++) {
+          const sum = activeStocks.reduce((acc, st) => acc + st.values[i], 0);
+          avgVals.push(Number((sum / activeStocks.length).toFixed(2)));
+        }
+        lines.push({
+          id: "__AVG__",
+          name: "族群平均",
+          color: "#103744",
+          kind: "avg",
+          values: avgVals
+        });
+      }
+
+      if (cmpState.showTaiex) {
+        lines.push({
+          id: "__TAIEX__",
+          name: "加權指數",
+          color: "#4B5563",
+          kind: "taiex",
+          values: rebaseSeries(preset.taiex, s, e)
+        });
+      }
+
+      // Compute rank series if needed (1 = highest return)
+      if (cmpState.mode === "rank") {
+        const rankMap = {};
+        lines.forEach(l => { rankMap[l.id] = []; });
+        for (let i = 0; i < len; i++) {
+          const sorted = [...lines].sort((a, b) => b.values[i] - a.values[i]);
+          sorted.forEach((l, idx) => { rankMap[l.id].push(idx + 1); });
+        }
+        lines.forEach(l => {
+          l.returnValues = l.values;
+          l.plotValues = rankMap[l.id];
+        });
+      } else {
+        lines.forEach(l => {
+          l.returnValues = l.values;
+          l.plotValues = l.values;
+        });
+      }
+
+      return { preset, dates, fullDates, lines, s, e };
+    }
+
+    function resolveLabelPositions(items, minY, maxY, minGap) {
+      if (!items.length) return items;
+      const sorted = [...items].sort((a, b) => a.targetY - b.targetY);
+      sorted.forEach(it => { it.y = Math.max(minY, Math.min(maxY, it.targetY)); });
+      for (let pass = 0; pass < 14; pass++) {
+        for (let i = 1; i < sorted.length; i++) {
+          const diff = sorted[i].y - sorted[i - 1].y;
+          if (diff < minGap) {
+            const push = (minGap - diff) / 2;
+            sorted[i - 1].y -= push;
+            sorted[i].y += push;
+          }
+        }
+        if (sorted[0].y < minY) sorted[0].y = minY;
+        for (let i = 1; i < sorted.length; i++) {
+          if (sorted[i].y < sorted[i - 1].y + minGap) sorted[i].y = sorted[i - 1].y + minGap;
+        }
+        const last = sorted[sorted.length - 1];
+        if (last.y > maxY) {
+          last.y = maxY;
+          for (let i = sorted.length - 2; i >= 0; i--) {
+            if (sorted[i].y > sorted[i + 1].y - minGap) sorted[i].y = sorted[i + 1].y - minGap;
+          }
+        }
+      }
+      return sorted;
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+    }
+
+    function drawComparisonFrame(ctx, W, H, data, progressFloat, opts = {}) {
+      const { preset, dates, fullDates, lines } = data;
+      const isVideo = !!opts.isVideo;
+      const isRank = cmpState.mode === "rank";
+      const totalSteps = Math.max(1, dates.length - 1);
+      const curStep = Math.max(0, Math.min(totalSteps, progressFloat));
+      const wholeIdx = Math.floor(curStep);
+      const frac = curStep - wholeIdx;
+      const nextIdx = Math.min(totalSteps, wholeIdx + 1);
+
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, 0, W, H);
+
+      let topOffset = 22;
+      if (isVideo) {
+        // Video top header banner (dark teal)
+        const bannerH = 92;
+        ctx.fillStyle = "#103744";
+        ctx.fillRect(0, 0, W, bannerH);
+
+        ctx.fillStyle = "#FAF6EE";
+        ctx.font = "700 26px 'Noto Sans TC', sans-serif";
+        ctx.fillText(`${preset.title} vs 加權指數（${isRank ? "排名演變" : "累積漲跌幅"}）`, 36, 40);
+
+        const curDateFull = fullDates[Math.min(dates.length - 1, Math.round(curStep))];
+        ctx.fillStyle = "#D7E4E8";
+        ctx.font = "500 15px 'Noto Sans TC', sans-serif";
+        ctx.fillText(`${fullDates[0]}  →  ${curDateFull}`, 36, 68);
+
+        // Progress bar inside banner
+        const barX = 280, barY = 61, barW = W - 430, barH = 6;
+        ctx.fillStyle = "rgba(255,255,255,0.22)";
+        drawRoundRect(ctx, barX, barY, barW, barH, 3);
+        ctx.fill();
+        const progW = Math.max(8, barW * (curStep / totalSteps));
+        ctx.fillStyle = "#E6C27A";
+        drawRoundRect(ctx, barX, barY, progW, barH, 3);
+        ctx.fill();
+
+        ctx.fillStyle = "#E6C27A";
+        ctx.font = "600 13px 'Noto Sans TC', sans-serif";
+        ctx.textAlign = "right";
+        ctx.fillText(fullDates[fullDates.length - 1], W - 36, 68);
+        ctx.textAlign = "left";
+
+        topOffset = bannerH + 26;
+      }
+
+      const padL = isVideo ? 78 : 64;
+      const padR = isVideo ? 236 : 206;
+      const padT = topOffset;
+      const padB = isVideo ? 56 : 44;
+      const plotW = W - padL - padR;
+      const plotH = H - padT - padB;
+
+      // Interpolate current point for each line & compute Y bounds
+      let yMin, yMax;
+      if (isRank) {
+        yMin = 0.7;
+        yMax = Math.max(2, lines.length) + 0.3;
+      } else {
+        let lo = -2, hi = 4;
+        lines.forEach(l => {
+          for (let i = 0; i <= wholeIdx; i++) {
+            lo = Math.min(lo, l.plotValues[i]);
+            hi = Math.max(hi, l.plotValues[i]);
+          }
+          const curVal = l.plotValues[wholeIdx] + (l.plotValues[nextIdx] - l.plotValues[wholeIdx]) * frac;
+          lo = Math.min(lo, curVal);
+          hi = Math.max(hi, curVal);
+        });
+        const span = Math.max(6, hi - lo);
+        const pad = span * 0.14;
+        yMin = opts.smoothYMin != null ? opts.smoothYMin : Math.floor((lo - pad) / 2) * 2;
+        yMax = opts.smoothYMax != null ? opts.smoothYMax : Math.ceil((hi + pad) / 2) * 2;
+        if (yMax - yMin < 6) { yMax += 3; yMin -= 3; }
+      }
+
+      const xOf = idx => padL + (idx / totalSteps) * plotW;
+      const yOf = val => {
+        if (isRank) {
+          return padT + ((val - yMin) / (yMax - yMin)) * plotH;
+        }
+        return padT + ((yMax - val) / (yMax - yMin)) * plotH;
+      };
+
+      // Background faint date watermark in video mode
+      if (isVideo) {
+        const wmDate = dates[Math.min(dates.length - 1, Math.round(curStep))];
+        ctx.save();
+        ctx.fillStyle = "rgba(16, 55, 68, 0.065)";
+        ctx.font = "800 108px 'Noto Sans TC', sans-serif";
+        ctx.textAlign = "right";
+        ctx.fillText(wmDate, padL + plotW - 18, padT + plotH - 22);
+        ctx.restore();
+      }
+
+      // Horizontal Gridlines & Y-axis labels
+      ctx.font = `${isVideo ? "500 13px" : "500 11px"} 'Noto Sans TC', sans-serif`;
+      ctx.textAlign = "right";
+      if (isRank) {
+        for (let r = 1; r <= lines.length; r++) {
+          const y = yOf(r);
+          ctx.strokeStyle = "#EFECE4";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(padL, y);
+          ctx.lineTo(padL + plotW, y);
+          ctx.stroke();
+          ctx.fillStyle = "#7D888E";
+          ctx.fillText(`#${r}`, padL - 10, y + 4);
+        }
+      } else {
+        const rawStep = (yMax - yMin) / 5;
+        const niceSteps = [1, 2, 5, 10, 15, 20, 25, 30, 50];
+        const step = niceSteps.find(s => s >= rawStep) || Math.ceil(rawStep / 10) * 10;
+        const startTick = Math.ceil(yMin / step) * step;
+        for (let v = startTick; v <= yMax; v += step) {
+          const y = yOf(v);
+          ctx.strokeStyle = v === 0 ? "#8E999E" : "#EFECE4";
+          ctx.lineWidth = v === 0 ? 1.4 : 1;
+          ctx.beginPath();
+          ctx.moveTo(padL, y);
+          ctx.lineTo(padL + plotW, y);
+          ctx.stroke();
+          ctx.fillStyle = v === 0 ? "#103744" : "#7D888E";
+          ctx.fillText(`${v > 0 ? "+" : ""}${v}%`, padL - 10, y + 4);
+        }
+      }
+      ctx.textAlign = "left";
+
+      // X-axis date ticks
+      const maxTicks = isVideo ? 8 : 9;
+      const tickEvery = Math.max(1, Math.ceil(dates.length / maxTicks));
+      ctx.fillStyle = "#7D888E";
+      ctx.font = `${isVideo ? "500 13px" : "500 11px"} 'Noto Sans TC', sans-serif`;
+      ctx.textAlign = "center";
+      for (let i = 0; i < dates.length; i += tickEvery) {
+        ctx.fillText(dates[i], xOf(i), padT + plotH + (isVideo ? 26 : 22));
+      }
+      if ((dates.length - 1) % tickEvery !== 0) {
+        ctx.fillText(dates[dates.length - 1], xOf(dates.length - 1), padT + plotH + (isVideo ? 26 : 22));
+      }
+      ctx.textAlign = "left";
+
+      // Interactive hover vertical guide
+      if (!isVideo && cmpState.hoverXIdx >= 0 && cmpState.hoverXIdx < dates.length) {
+        const hx = xOf(cmpState.hoverXIdx);
+        ctx.save();
+        ctx.strokeStyle = "rgba(16, 55, 68, 0.28)";
+        ctx.setLineDash([4, 4]);
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(hx, padT);
+        ctx.lineTo(hx, padT + plotH);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Draw Lines (TAIEX first, then stocks, then Group Avg on top)
+      const drawOrder = [...lines].sort((a, b) => {
+        const prio = k => (k === "taiex" ? 0 : k === "stock" ? 1 : 2);
+        return prio(a.kind) - prio(b.kind);
+      });
+
+      const endLabels = [];
+      drawOrder.forEach(l => {
+        ctx.save();
+        ctx.strokeStyle = l.color;
+        ctx.lineJoin = "round";
+        ctx.lineCap = "round";
+        if (l.kind === "taiex") {
+          ctx.setLineDash([6, 5]);
+          ctx.lineWidth = isVideo ? 2.6 : 2.1;
+        } else if (l.kind === "avg") {
+          ctx.lineWidth = isVideo ? 3.8 : 3.2;
+        } else {
+          ctx.lineWidth = isVideo ? 2.5 : 2.1;
+        }
+
+        ctx.beginPath();
+        for (let i = 0; i <= wholeIdx; i++) {
+          const px = xOf(i);
+          const py = yOf(l.plotValues[i]);
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        const curPlotVal = l.plotValues[wholeIdx] + (l.plotValues[nextIdx] - l.plotValues[wholeIdx]) * frac;
+        const curRetVal = l.returnValues[wholeIdx] + (l.returnValues[nextIdx] - l.returnValues[wholeIdx]) * frac;
+        const endX = xOf(curStep);
+        const endY = yOf(curPlotVal);
+        if (frac > 0) ctx.lineTo(endX, endY);
+        ctx.stroke();
+        ctx.restore();
+
+        // End dot
+        ctx.beginPath();
+        ctx.arc(endX, endY, l.kind === "avg" ? 5 : 4, 0, Math.PI * 2);
+        ctx.fillStyle = l.color;
+        ctx.fill();
+        ctx.strokeStyle = "#FFFFFF";
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        endLabels.push({
+          line: l,
+          endX,
+          targetY: endY,
+          curRetVal,
+          curRankVal: Math.round(curPlotVal)
+        });
+      });
+
+      // Right-side collision-avoided pill badges
+      const pillH = isVideo ? 28 : 24;
+      const minGap = isVideo ? 31 : 27;
+      const positioned = resolveLabelPositions(endLabels, padT + 14, padT + plotH - 14, minGap);
+      const labelBaseX = isVideo ? Math.min(padL + plotW + 14, xOf(curStep) + 16) : (padL + plotW + 12);
+
+      positioned.forEach(item => {
+        const l = item.line;
+        const y = item.y;
+        const valText = `${item.curRetVal > 0 ? "+" : ""}${item.curRetVal.toFixed(1)}%`;
+        const nameText = isRank ? `#${item.curRankVal} ${l.name}` : l.name;
+
+        // Subtle connector line if label shifted
+        if (Math.abs(y - item.targetY) > 2 || labelBaseX - item.endX > 18) {
+          ctx.save();
+          ctx.strokeStyle = "rgba(100,116,139,0.28)";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(item.endX + 5, item.targetY);
+          ctx.lineTo(labelBaseX - 3, y);
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        const pillW = isVideo ? 210 : 186;
+        const py = y - pillH / 2;
+
+        if (l.kind === "avg") {
+          ctx.fillStyle = "#103744";
+          drawRoundRect(ctx, labelBaseX, py, pillW, pillH, 13);
+          ctx.fill();
+          ctx.fillStyle = "#FAF6EE";
+          ctx.font = `700 ${isVideo ? "13px" : "11.5px"} 'Noto Sans TC', sans-serif`;
+          ctx.fillText(nameText, labelBaseX + 12, y + 4.5);
+          ctx.textAlign = "right";
+          ctx.fillStyle = item.curRetVal >= 0 ? "#FCA5A5" : "#86EFAC";
+          ctx.fillText(valText, labelBaseX + pillW - 10, y + 4.5);
+          ctx.textAlign = "left";
+        } else {
+          ctx.fillStyle = l.kind === "taiex" ? "#F1F5F9" : "#F8F6F0";
+          drawRoundRect(ctx, labelBaseX, py, pillW, pillH, 12);
+          ctx.fill();
+          ctx.strokeStyle = "#E5DEC9";
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          // Color dot
+          ctx.beginPath();
+          ctx.arc(labelBaseX + 12, y, 4, 0, Math.PI * 2);
+          ctx.fillStyle = l.color;
+          ctx.fill();
+
+          // Name
+          ctx.fillStyle = "#1F2A30";
+          ctx.font = `600 ${isVideo ? "13px" : "11.5px"} 'Noto Sans TC', sans-serif`;
+          ctx.fillText(nameText, labelBaseX + 22, y + 4.5);
+
+          // Value pill
+          const valBadgeW = isVideo ? 64 : 56;
+          const vbx = labelBaseX + pillW - valBadgeW - 4;
+          ctx.fillStyle = item.curRetVal > 0 ? "#FDECEC" : (item.curRetVal < 0 ? "#E7F5EE" : "#EEF2F3");
+          drawRoundRect(ctx, vbx, py + 3, valBadgeW, pillH - 6, 9);
+          ctx.fill();
+
+          ctx.fillStyle = item.curRetVal > 0 ? "#C83E37" : (item.curRetVal < 0 ? "#1E7A52" : "#5B666C");
+          ctx.font = `700 ${isVideo ? "12.5px" : "11px"} 'Noto Sans TC', sans-serif`;
+          ctx.textAlign = "right";
+          ctx.fillText(valText, vbx + valBadgeW - 6, y + 4);
+          ctx.textAlign = "left";
+        }
+      });
+
+      return { yMin, yMax, padL, plotW, datesLen: dates.length };
+    }
+
+    function renderCompareControls() {
+      const preset = getCmpPreset();
+      const maxIdx = preset.dates.length - 1;
+      cmpState.startIdx = Math.max(0, Math.min(cmpState.startIdx, maxIdx - 1));
+      cmpState.endIdx = Math.max(cmpState.startIdx + 1, Math.min(cmpState.endIdx, maxIdx));
+
+      // Header title
+      const activeCnt = preset.series.filter(s => !cmpState.removedIds.has(s.id) && !cmpState.hiddenIds.has(s.id)).length + (cmpState.extraItems || []).filter(ex => !cmpState.removedIds.has(ex.id) && !cmpState.hiddenIds.has(ex.id)).length;
+      document.getElementById("cmp-title").textContent = `${preset.title}（已選 ${activeCnt} 檔）`;
+      document.getElementById("cmp-subtitle").textContent =
+        cmpState.mode === "rank"
+          ? "排名演變（#1 為區間最強，起點歸零計算）"
+          : "走勢比較（起點統一歸零，含族群平均 vs 加權指數）";
+
+      // Date selects & sliders
+      const startSel = document.getElementById("cmp-start-date");
+      const endSel = document.getElementById("cmp-end-date");
+      startSel.innerHTML = preset.fullDates.slice(0, maxIdx).map((d, i) => `<option value="${i}" class="text-[#1F2A30]" ${i === cmpState.startIdx ? "selected" : ""}>${d}</option>`).join("");
+      endSel.innerHTML = preset.fullDates.map((d, i) => i === 0 ? "" : `<option value="${i}" class="text-[#1F2A30]" ${i === cmpState.endIdx ? "selected" : ""}>${d}</option>`).join("");
+
+      const slStart = document.getElementById("cmp-slider-start");
+      const slEnd = document.getElementById("cmp-slider-end");
+      slStart.max = String(maxIdx - 1);
+      slStart.value = String(cmpState.startIdx);
+      slEnd.max = String(maxIdx);
+      slEnd.value = String(cmpState.endIdx);
+      document.getElementById("cmp-range-label").textContent =
+        `${preset.fullDates[cmpState.startIdx]} ～ ${preset.fullDates[cmpState.endIdx]}（共 ${cmpState.endIdx - cmpState.startIdx} 個交易日）`;
+
+      // Mode buttons
+      const btnRet = document.getElementById("cmp-mode-return");
+      const btnRank = document.getElementById("cmp-mode-rank");
+      btnRet.className = cmpState.mode === "return"
+        ? "px-2.5 py-1 rounded-full bg-[#FAF6EE] text-[#103744] font-semibold transition"
+        : "px-2.5 py-1 rounded-full text-[#DCE7EA] hover:text-white transition";
+      btnRank.className = cmpState.mode === "rank"
+        ? "px-2.5 py-1 rounded-full bg-[#FAF6EE] text-[#103744] font-semibold transition"
+        : "px-2.5 py-1 rounded-full text-[#DCE7EA] hover:text-white transition";
+
+      // Chips (preset series + added extra stocks/sectors)
+      const chipsEl = document.getElementById("cmp-chips");
+      const allChipItems = [
+        ...preset.series.filter(s => !cmpState.removedIds.has(s.id)),
+        ...(cmpState.extraItems || []).filter(ex => !cmpState.removedIds.has(ex.id))
+      ];
+      chipsEl.innerHTML = allChipItems.map(s => {
+        const isHidden = cmpState.hiddenIds.has(s.id);
+        return `
+          <span class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border transition ${isHidden ? "border-[#E5DEC9] bg-[#F8F6F0] text-[#9AA4A9] opacity-60" : "border-[#D8CEB8] bg-white text-[#1F2A30] font-medium"}">
+            <button type="button" data-cmp-toggle="${s.id}" class="inline-flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full" style="background:${s.color}"></span>
+              <span>${s.name}</span>
+            </button>
+            <button type="button" data-cmp-remove="${s.id}" class="text-[#9AA4A9] hover:text-[#C83E37] ml-0.5" title="移出比較">×</button>
+          </span>`;
+      }).join("");
+
+      // Toggle buttons styling
+      const avgBtn = document.getElementById("cmp-toggle-avg");
+      avgBtn.className = cmpState.showAvg
+        ? "inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#103744] bg-[#103744] text-[#FAF6EE] font-medium transition"
+        : "inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#D8CEB8] bg-white text-[#7D888E] transition";
+      const txBtn = document.getElementById("cmp-toggle-taiex");
+      txBtn.className = cmpState.showTaiex
+        ? "inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#5B666C] bg-[#F4F2EC] text-[#1F2A30] font-medium transition"
+        : "inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#D8CEB8] bg-white text-[#7D888E] transition";
+    }
+
+    function renderCompareChart() {
+      if (cmpState.isAnimating) return;
+      const canvas = document.getElementById("cmp-canvas");
+      if (!canvas) return;
+      const containerW = Math.max(640, canvas.parentElement.clientWidth || 1040);
+      const logicalW = containerW;
+      const logicalH = Math.min(480, Math.max(360, Math.round(containerW * 0.44)));
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      canvas.width = Math.round(logicalW * dpr);
+      canvas.height = Math.round(logicalH * dpr);
+      canvas.style.height = logicalH + "px";
+
+      const ctx = canvas.getContext("2d");
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const data = computeCmpPlotData();
+      drawComparisonFrame(ctx, logicalW, logicalH, data, data.dates.length - 1, { isVideo: false });
+    }
+
+    function stopCompareVideo() {
+      if (cmpState.animRaf) {
+        cancelAnimationFrame(cmpState.animRaf);
+        cmpState.animRaf = null;
+      }
+      if (cmpState.mediaRecorder && cmpState.mediaRecorder.state !== "inactive") {
+        try { cmpState.mediaRecorder.stop(); } catch (e) {}
+      }
+      cmpState.isAnimating = false;
+      document.getElementById("btn-play-video-icon").textContent = "▶";
+      document.getElementById("btn-play-video-text").textContent = "產生影片";
+      document.getElementById("cmp-video-status").classList.add("hidden");
+    }
+
+    function startCompareVideo() {
+      if (cmpState.isAnimating) {
+        stopCompareVideo();
+        renderCompareChart();
+        return;
+      }
+
+      const canvas = document.getElementById("cmp-canvas");
+      const data = computeCmpPlotData();
+      if (data.lines.length === 0) {
+        showToast("請至少保留 1 條比較曲線");
+        return;
+      }
+
+      cmpState.isAnimating = true;
+      cmpState.hoverXIdx = -1;
+      document.getElementById("cmp-tooltip").classList.add("hidden");
+      document.getElementById("btn-download-video").classList.add("hidden");
+      document.getElementById("btn-play-video-icon").textContent = "■";
+      document.getElementById("btn-play-video-text").textContent = "停止錄製";
+
+      const statusEl = document.getElementById("cmp-video-status");
+      const recText = document.getElementById("cmp-rec-text");
+      statusEl.classList.remove("hidden");
+
+      // Switch canvas to crisp 16:9 1280x720 for video export
+      const VW = 1280, VH = 720;
+      canvas.width = VW;
+      canvas.height = VH;
+      const dispW = canvas.parentElement.clientWidth || 1040;
+      canvas.style.height = Math.round(dispW * 9 / 16) + "px";
+      const ctx = canvas.getContext("2d");
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+      // Setup MediaRecorder if supported
+      let chunks = [];
+      let ext = "webm";
+      let canRecord = typeof MediaRecorder !== "undefined" && typeof canvas.captureStream === "function";
+      if (canRecord) {
+        const mimeCandidates = [
+          { mime: "video/mp4;codecs=avc1", ext: "mp4" },
+          { mime: "video/mp4", ext: "mp4" },
+          { mime: "video/webm;codecs=vp9", ext: "webm" },
+          { mime: "video/webm;codecs=vp8", ext: "webm" },
+          { mime: "video/webm", ext: "webm" }
+        ];
+        const picked = mimeCandidates.find(c => MediaRecorder.isTypeSupported(c.mime));
+        try {
+          const stream = canvas.captureStream(30);
+          cmpState.mediaRecorder = picked
+            ? new MediaRecorder(stream, { mimeType: picked.mime, videoBitsPerSecond: 4000000 })
+            : new MediaRecorder(stream);
+          if (picked) ext = picked.ext;
+          cmpState.mediaRecorder.ondataavailable = ev => {
+            if (ev.data && ev.data.size > 0) chunks.push(ev.data);
+          };
+          cmpState.mediaRecorder.onstop = () => {
+            if (!chunks.length) return;
+            if (cmpState.recordedUrl) URL.revokeObjectURL(cmpState.recordedUrl);
+            const blob = new Blob(chunks, { type: picked ? picked.mime : "video/webm" });
+            cmpState.recordedUrl = URL.createObjectURL(blob);
+            const dlBtn = document.getElementById("btn-download-video");
+            dlBtn.href = cmpState.recordedUrl;
+            const d0 = data.fullDates[0].replace(/\//g, "");
+            const d1 = data.fullDates[data.fullDates.length - 1].replace(/\//g, "");
+            dlBtn.download = `${data.preset.title}_vs_加權指數_${d0}-${d1}.${ext}`;
+            document.getElementById("btn-download-video-text").textContent = `下載影片 (.${ext})`;
+            dlBtn.classList.remove("hidden");
+            showToast(`趨勢路徑影片錄製完成（.${ext}），請點擊「下載影片」儲存`);
+          };
+          cmpState.mediaRecorder.start();
+        } catch (err) {
+          canRecord = false;
+          console.warn("MediaRecorder unavailable:", err);
+        }
+      }
+
+      const totalSteps = Math.max(1, data.dates.length - 1);
+      const msPerDay = Math.max(380, Math.min(650, Math.round(7500 / totalSteps)));
+      const animDuration = totalSteps * msPerDay;
+      const holdDuration = 1400;
+      const startTime = performance.now();
+
+      let smoothYMin = -4;
+      let smoothYMax = 8;
+
+      function tick(now) {
+        if (!cmpState.isAnimating) return;
+        const elapsed = now - startTime;
+        const rawProg = Math.min(totalSteps, (elapsed / animDuration) * totalSteps);
+        const wholeIdx = Math.floor(rawProg);
+        const frac = rawProg - wholeIdx;
+        const nextIdx = Math.min(totalSteps, wholeIdx + 1);
+
+        // Compute target Y bounds for smooth auto-scaling
+        let lo = -2, hi = 4;
+        data.lines.forEach(l => {
+          for (let i = 0; i <= wholeIdx; i++) {
+            lo = Math.min(lo, l.plotValues[i]);
+            hi = Math.max(hi, l.plotValues[i]);
+          }
+          const cv = l.plotValues[wholeIdx] + (l.plotValues[nextIdx] - l.plotValues[wholeIdx]) * frac;
+          lo = Math.min(lo, cv);
+          hi = Math.max(hi, cv);
+        });
+        const pad = Math.max(6, hi - lo) * 0.14;
+        const targetMin = lo - pad;
+        const targetMax = hi + pad;
+        smoothYMin += (targetMin - smoothYMin) * 0.16;
+        smoothYMax += (targetMax - smoothYMax) * 0.16;
+
+        drawComparisonFrame(ctx, VW, VH, data, rawProg, {
+          isVideo: true,
+          smoothYMin,
+          smoothYMax
+        });
+
+        const curDate = data.dates[Math.min(data.dates.length - 1, Math.round(rawProg))];
+        recText.textContent = `${canRecord ? "錄製中" : "播放中"} ${curDate}（${Math.min(100, Math.round((elapsed / (animDuration + holdDuration)) * 100))}%）`;
+
+        if (elapsed < animDuration + holdDuration) {
+          cmpState.animRaf = requestAnimationFrame(tick);
+        } else {
+          cmpState.isAnimating = false;
+          if (cmpState.mediaRecorder && cmpState.mediaRecorder.state !== "inactive") {
+            cmpState.mediaRecorder.stop();
+          }
+          document.getElementById("btn-play-video-icon").textContent = "▶";
+          document.getElementById("btn-play-video-text").textContent = "重新產生影片";
+          statusEl.classList.add("hidden");
+        }
+      }
+
+      cmpState.animRaf = requestAnimationFrame(tick);
+    }
+
+    function openCompareModal(presetKey) {
+      if (presetKey) {
+        let resolvedKey = COMPARE_PRESETS[presetKey] ? presetKey : null;
+        if (!resolvedKey) {
+          const found = Object.entries(COMPARE_PRESETS).find(([k, v]) => v.title === presetKey);
+          if (found) resolvedKey = found[0];
+        }
+        if (resolvedKey) {
+          cmpState.presetKey = resolvedKey;
+          const sel = document.getElementById("cmp-preset-select");
+          if (sel) sel.value = resolvedKey;
+        }
+      }
+      const preset = getCmpPreset();
+      cmpState.startIdx = 0;
+      cmpState.endIdx = preset.dates.length - 1;
+      cmpState.hiddenIds.clear();
+      cmpState.removedIds.clear();
+      cmpState.extraItems = [];
+      document.getElementById("btn-download-video").classList.add("hidden");
+      document.getElementById("compare-modal").classList.remove("hidden");
+      renderCompareControls();
+      requestAnimationFrame(() => renderCompareChart());
+    }
+
+    // Bind Comparison Modal Events
+    document.getElementById("btn-open-compare").addEventListener("click", () => openCompareModal());
+    document.getElementById("btn-close-compare").addEventListener("click", () => {
+      stopCompareVideo();
+      document.getElementById("compare-modal").classList.add("hidden");
+    });
+    document.getElementById("compare-modal").addEventListener("click", e => {
+      if (e.target.id === "compare-modal") {
+        stopCompareVideo();
+        document.getElementById("compare-modal").classList.add("hidden");
+      }
+    });
+
+    document.getElementById("cmp-preset-select").addEventListener("change", e => {
+      stopCompareVideo();
+      openCompareModal(e.target.value);
+    });
+
+    document.querySelectorAll(".cmp-range-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        stopCompareVideo();
+        const preset = getCmpPreset();
+        const maxIdx = preset.dates.length - 1;
+        const val = btn.dataset.cmpRange;
+        cmpState.endIdx = maxIdx;
+        cmpState.startIdx = val === "all" ? 0 : Math.max(0, maxIdx - Number(val));
+        document.querySelectorAll(".cmp-range-btn").forEach(b => {
+          b.className = b === btn
+            ? "cmp-range-btn px-2.5 py-1 rounded-full bg-[#FAF6EE] text-[#103744] font-semibold transition"
+            : "cmp-range-btn px-2.5 py-1 rounded-full text-[#DCE7EA] hover:text-white transition";
+        });
+        renderCompareControls();
+        renderCompareChart();
+      });
+    });
+
+    document.getElementById("cmp-start-date").addEventListener("change", e => {
+      stopCompareVideo();
+      cmpState.startIdx = Number(e.target.value);
+      if (cmpState.startIdx >= cmpState.endIdx) cmpState.endIdx = Math.min(getCmpPreset().dates.length - 1, cmpState.startIdx + 1);
+      renderCompareControls();
+      renderCompareChart();
+    });
+    document.getElementById("cmp-end-date").addEventListener("change", e => {
+      stopCompareVideo();
+      cmpState.endIdx = Number(e.target.value);
+      if (cmpState.endIdx <= cmpState.startIdx) cmpState.startIdx = Math.max(0, cmpState.endIdx - 1);
+      renderCompareControls();
+      renderCompareChart();
+    });
+
+    document.getElementById("cmp-slider-start").addEventListener("input", e => {
+      stopCompareVideo();
+      cmpState.startIdx = Number(e.target.value);
+      if (cmpState.startIdx >= cmpState.endIdx) cmpState.endIdx = Math.min(getCmpPreset().dates.length - 1, cmpState.startIdx + 1);
+      renderCompareControls();
+      renderCompareChart();
+    });
+    document.getElementById("cmp-slider-end").addEventListener("input", e => {
+      stopCompareVideo();
+      cmpState.endIdx = Number(e.target.value);
+      if (cmpState.endIdx <= cmpState.startIdx) cmpState.startIdx = Math.max(0, cmpState.endIdx - 1);
+      renderCompareControls();
+      renderCompareChart();
+    });
+
+    document.getElementById("cmp-mode-return").addEventListener("click", () => {
+      stopCompareVideo();
+      cmpState.mode = "return";
+      renderCompareControls();
+      renderCompareChart();
+    });
+    document.getElementById("cmp-mode-rank").addEventListener("click", () => {
+      stopCompareVideo();
+      cmpState.mode = "rank";
+      renderCompareControls();
+      renderCompareChart();
+    });
+
+    document.getElementById("cmp-toggle-avg").addEventListener("click", () => {
+      stopCompareVideo();
+      cmpState.showAvg = !cmpState.showAvg;
+      renderCompareControls();
+      renderCompareChart();
+    });
+    document.getElementById("cmp-toggle-taiex").addEventListener("click", () => {
+      stopCompareVideo();
+      cmpState.showTaiex = !cmpState.showTaiex;
+      renderCompareControls();
+      renderCompareChart();
+    });
+
+    document.getElementById("cmp-chips").addEventListener("click", e => {
+      const rmBtn = e.target.closest("[data-cmp-remove]");
+      if (rmBtn) {
+        stopCompareVideo();
+        cmpState.removedIds.add(rmBtn.dataset.cmpRemove);
+        renderCompareControls();
+        renderCompareChart();
+        return;
+      }
+      const tgBtn = e.target.closest("[data-cmp-toggle]");
+      if (tgBtn) {
+        stopCompareVideo();
+        const id = tgBtn.dataset.cmpToggle;
+        if (cmpState.hiddenIds.has(id)) cmpState.hiddenIds.delete(id);
+        else cmpState.hiddenIds.add(id);
+        renderCompareControls();
+        renderCompareChart();
+      }
+    });
+
+    // Add Sector Average to Comparison
+    document.getElementById("cmp-add-sector").addEventListener("change", e => {
+      const pkey = e.target.value;
+      e.target.value = "";
+      if (!pkey || !COMPARE_PRESETS[pkey]) return;
+      const targetPreset = COMPARE_PRESETS[pkey];
+      const dateMap = getPresetAvgDateMap(pkey);
+      addExtraItemToCompare({
+        id: `__SEC_${pkey}__`,
+        name: `${targetPreset.title.split("（")[0]}（平均）`,
+        color: pkey === "netcom_wifi" ? "#0D9488" : "#B45309",
+        kind: "sector",
+        dateMap
+      });
+    });
+
+    // Searchable Add Stock Input + Autocomplete Dropdown
+    const cmpSearchInput = document.getElementById("cmp-stock-search");
+    const cmpDropdown = document.getElementById("cmp-stock-dropdown");
+
+    function renderCmpStockDropdown(query) {
+      const q = (query || "").trim().toLowerCase();
+      const all = getAllTaxonomyStocksFlat();
+      const filtered = q
+        ? all.filter(s => s.ticker.toLowerCase().includes(q) || s.name.toLowerCase().includes(q) || s.sub_sector.toLowerCase().includes(q))
+        : all.filter(s => s.hasDaily);
+
+      const top = filtered.slice(0, 24);
+      if (!top.length) {
+        cmpDropdown.innerHTML = `<div class="px-3 py-2 text-[#7D888E]">找不到符合「${escapeHtml(q)}」的個股</div>`;
+      } else {
+        const headerHtml = !q
+          ? `<div class="px-3 py-1.5 text-[11px] font-semibold text-[#103744] bg-[#FAF6EE] border-b border-[#EFE9DB]">${IS_LIVE_COMPARE_HISTORY ? `全市場逐日歷史個股（${Object.keys(GROUNDED_DAILY_MAP).length} 檔，支援跨族群疊加）` : `可立即加入的實測逐日個股（${Object.keys(GROUNDED_DAILY_MAP).length} 檔，支援跨族群疊加）`}</div>`
+          : "";
+        cmpDropdown.innerHTML = headerHtml + top.map(s => `
+          <button type="button" data-pick-stock="${s.ticker}" class="w-full text-left px-3 py-2 hover:bg-[#FAF6EE] flex items-center justify-between gap-2 border-b border-[#F5F1E6] last:border-b-0">
+            <div class="min-w-0">
+              <span class="font-bold text-[#103744] tabular-nums mr-1.5">${s.ticker}</span>
+              <span class="text-[#1F2A30] font-medium">${escapeHtml(s.name)}</span>
+              <div class="text-[10px] text-[#7D888E] truncate">${escapeHtml(s.sub_sector)}</div>
+            </div>
+            ${s.hasDaily
+              ? `<span class="shrink-0 px-1.5 py-0.5 rounded bg-[#E7F5EE] text-[#1E7A52] text-[10px] font-semibold">實測逐日</span>`
+              : `<span class="shrink-0 px-1.5 py-0.5 rounded bg-[#F4F2EC] text-[#7D888E] text-[10px]">待接排程</span>`
+            }
+          </button>`).join("");
+      }
+      cmpDropdown.classList.remove("hidden");
+    }
+
+    cmpSearchInput.addEventListener("focus", () => renderCmpStockDropdown(cmpSearchInput.value));
+    cmpSearchInput.addEventListener("input", () => renderCmpStockDropdown(cmpSearchInput.value));
+    cmpDropdown.addEventListener("click", e => {
+      const btn = e.target.closest("[data-pick-stock]");
+      if (!btn) return;
+      const tk = btn.dataset.pickStock;
+      cmpDropdown.classList.add("hidden");
+      cmpSearchInput.value = "";
+
+      const grounded = GROUNDED_DAILY_MAP[tk];
+      if (grounded) {
+        addExtraItemToCompare({
+          id: grounded.id,
+          name: grounded.name,
+          color: grounded.color || EXTRA_PALETTE[cmpState.extraItems.length % EXTRA_PALETTE.length],
+          kind: "stock",
+          dateMap: grounded.dateMap
+        });
+      } else {
+        const meta = getAllTaxonomyStocksFlat().find(x => x.ticker === tk);
+        showToast(`${tk} ${meta ? meta.name : ""} 目前為離線預覽尚未載入逐日收盤價；部署至 GitHub 跑完 Actions 後即可任意加入 665 檔台股`);
+      }
+    });
+    document.addEventListener("click", e => {
+      if (!e.target.closest("#cmp-stock-search") && !e.target.closest("#cmp-stock-dropdown")) {
+        cmpDropdown.classList.add("hidden");
+      }
+    });
+
+    document.getElementById("btn-play-video").addEventListener("click", () => startCompareVideo());
+
+    // Hover Tooltip on Comparison Canvas
+    const cmpCanvasEl = document.getElementById("cmp-canvas");
+    const cmpTipEl = document.getElementById("cmp-tooltip");
+    cmpCanvasEl.addEventListener("mousemove", e => {
+      if (cmpState.isAnimating) return;
+      const rect = cmpCanvasEl.getBoundingClientRect();
+      const mx = e.clientX - rect.left;
+      const data = computeCmpPlotData();
+      const padL = 64, padR = 206;
+      const plotW = Math.max(100, rect.width - padL - padR);
+      if (mx < padL - 10 || mx > padL + plotW + 10) {
+        cmpState.hoverXIdx = -1;
+        cmpTipEl.classList.add("hidden");
+        renderCompareChart();
+        return;
+      }
+      const idx = Math.max(0, Math.min(data.dates.length - 1, Math.round(((mx - padL) / plotW) * (data.dates.length - 1))));
+      cmpState.hoverXIdx = idx;
+      renderCompareChart();
+
+      const sorted = [...data.lines].sort((a, b) => b.returnValues[idx] - a.returnValues[idx]);
+      cmpTipEl.innerHTML = `<div class="font-bold text-[#E6C27A] mb-1">${data.fullDates[idx]}</div>` +
+        sorted.map(l => {
+          const v = l.returnValues[idx];
+          const cls = v > 0 ? "text-[#FCA5A5]" : (v < 0 ? "text-[#86EFAC]" : "text-[#CBD5E1]");
+          return `<div class="flex items-center justify-between gap-3 py-0.5"><span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full" style="background:${l.color}"></span>${l.name}</span><span class="font-bold tabular-nums ${cls}">${v > 0 ? "+" : ""}${v.toFixed(1)}%</span></div>`;
+        }).join("");
+      cmpTipEl.classList.remove("hidden");
+      const tipX = Math.min(rect.width - 200, Math.max(12, mx + 14));
+      cmpTipEl.style.left = tipX + "px";
+      cmpTipEl.style.top = "14px";
+    });
+    cmpCanvasEl.addEventListener("mouseleave", () => {
+      if (cmpState.isAnimating) return;
+      cmpState.hoverXIdx = -1;
+      cmpTipEl.classList.add("hidden");
+      renderCompareChart();
+    });
+    window.addEventListener("resize", () => {
+      if (!document.getElementById("compare-modal").classList.contains("hidden") && !cmpState.isAnimating) {
+        renderCompareChart();
+      }
+    });
+
+    // Init
+
+    const ALLEN_AI_2027 = {"author": "Allen 產業觀察", "date": "2026/12/25", "title": "2027 起｜從算力建設走向 AI 應用擴散", "subtitle": "尋找下一階段市場主流候選", "intro": "過去幾年，AI 投資主要集中於算力與資料中心建設。隨著模型能力提升、推論成本下降，以及企業對效率與自動化的需求增加，AI 的商業機會有望進一步擴散至企業軟體、資安、邊緣運算、智慧製造、機器人與智慧醫療等領域。", "focus": "2027 年起，我會特別關注那些從試驗導入走向規模部署、開始產生持續收入，而且相關業務已足以帶動整體獲利成長的企業。當營運證據改善，同時出現獲利預期上修與產業相對強勢，這些族群就具備成為下一階段市場重要主流的條件。", "drivers": ["模型能力提升", "推論成本下降", "效率與自動化需求增加"], "stages": ["試驗導入", "規模部署", "持續收入"], "conditions": ["營運證據改善", "獲利預期上修", "產業相對強勢"], "footnote": "研究優先順序，非預期報酬排名；未納入即時估值。跨領域公司可重複列入，AI 業務占比仍須驗證。", "domains": [{"key": "enterprise_sw", "seq": "01 / 06", "name": "企業軟體", "sub_sector": "2027 AI應用｜企業軟體", "accent": "#0D9488", "thesis": "關注 AI 從功能升級，走向付費加購與持續收入", "warning": "軟體、代理與整合服務並存；新增 AI 功能不一定能漲價。", "sources": "gss.com.tw | systex.com | aceraeb.com | 公司公開資料", "stocks": [{"rank": "01", "code": "6752", "name": "叡揚", "market": "上櫃", "tag": "", "role": "企業軟體／知識管理", "track": "AI加購、訂閱續約"}, {"rank": "02", "code": "6214", "name": "精誠", "market": "上市", "tag": "", "role": "資料整合／AI專案", "track": "服務毛利、專案複製"}, {"rank": "03", "code": "6811", "name": "宏碁資訊", "market": "上櫃", "tag": "", "role": "雲端服務／AI導入", "track": "雲端續約、AI服務收入"}, {"rank": "04", "code": "2453", "name": "凌群", "market": "上市", "tag": "", "role": "AI平台／流程自動化", "track": "自有產品、付費客戶"}, {"rank": "05", "code": "6689", "name": "伊雲谷", "market": "上市", "tag": "", "role": "雲端AI／顧問服務", "track": "導入轉長約、獲利改善"}, {"rank": "06", "code": "2471", "name": "資通", "market": "上市", "tag": "", "role": "企業系統／產業AI", "track": "AI模組加購、維護收入"}, {"rank": "07", "code": "6741", "name": "91APP-KY", "market": "上櫃", "tag": "", "role": "零售SaaS／AI應用", "track": "客戶加購、有機成長"}, {"rank": "08", "code": "6221", "name": "晉泰", "market": "上櫃", "tag": "", "role": "雲地整合／企業知識AI", "track": "服務收入、專案毛利"}, {"rank": "09", "code": "5209", "name": "新鼎", "market": "上櫃", "tag": "", "role": "工業軟體／製程優化", "track": "平台複製、AI貢獻"}, {"rank": "10", "code": "5203", "name": "訊連", "market": "上市", "tag": "", "role": "企業視覺AI／影像軟體", "track": "企業授權、訂閱成長"}]}, {"key": "cybersecurity", "seq": "02 / 06", "name": "資安", "sub_sector": "2027 AI應用｜資安", "accent": "#2563EB", "thesis": "關注企業 AI 普及帶來的資料防護與治理需求", "warning": "自研產品、委外監控與代理商的獲利模式不同。", "sources": "acercsi.com | chtsecurity.com | cycraft.com | 公司公開資料", "stocks": [{"rank": "01", "code": "6690", "name": "安碁資訊", "market": "上櫃", "tag": "", "role": "資安監控／委外服務", "track": "新增合約、續約率"}, {"rank": "02", "code": "7765", "name": "中華資安", "market": "上市", "tag": "", "role": "監控服務／AI治理", "track": "持續收入、產品加購"}, {"rank": "03", "code": "7823", "name": "奧義賽博-KY創", "market": "上市", "tag": "", "role": "自研AI資安平台", "track": "訂閱擴張、損益平衡"}, {"rank": "04", "code": "7714", "name": "創泓科技", "market": "上櫃", "tag": "", "role": "資安代理／監控平台", "track": "服務占比、客戶擴張"}, {"rank": "05", "code": "3029", "name": "零壹", "market": "上市", "tag": "", "role": "資安代理／雲端整合", "track": "資安產品組合、毛利"}, {"rank": "06", "code": "6112", "name": "邁達特", "market": "上市", "tag": "", "role": "資安整合／雲端防護", "track": "服務附加價值、續約"}, {"rank": "07", "code": "6214", "name": "精誠", "market": "上市", "tag": "", "role": "集團資安服務／整合", "track": "服務收入、跨客戶銷售"}, {"rank": "08", "code": "2480", "name": "敦陽科", "market": "上市", "tag": "", "role": "資安整合／MDR服務", "track": "維運收入、專案毛利"}, {"rank": "09", "code": "6811", "name": "宏碁資訊", "market": "上櫃", "tag": "", "role": "雲端資安／MDR平台", "track": "託管服務、客戶續約"}, {"rank": "10", "code": "2471", "name": "資通", "market": "上市", "tag": "", "role": "資料防護／資安軟體", "track": "產品授權、企業導入"}]}, {"key": "edge_ai", "seq": "03 / 06", "name": "邊緣運算", "sub_sector": "2027 AI應用｜邊緣運算", "accent": "#7C3AED", "thesis": "關注即時推論需求，能否轉成設備升級與量產", "warning": "工業電腦不全是 AI；需區分景氣復甦與 AI 新增需求。", "sources": "advantech.com | adlinktech.com | innodisk.com | 公司公開資料", "stocks": [{"rank": "01", "code": "2395", "name": "研華", "market": "上市", "tag": "", "role": "邊緣AI平台／產業整合", "track": "設計導入、量產出貨"}, {"rank": "02", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "機器人／工業AI運算", "track": "平台出貨、獲利改善"}, {"rank": "03", "code": "6579", "name": "研揚", "market": "上市", "tag": "", "role": "嵌入式AI／邊緣系統", "track": "AI產品比重、量產案"}, {"rank": "04", "code": "8234", "name": "新漢", "market": "上櫃", "tag": "", "role": "邊緣AI／機器人控制", "track": "整合方案、量產轉換"}, {"rank": "05", "code": "5289", "name": "宜鼎", "market": "上櫃", "tag": "", "role": "工業儲存／集團AI平台", "track": "AI收入、產品組合"}, {"rank": "06", "code": "3088", "name": "艾訊", "market": "上櫃", "tag": "", "role": "邊緣AI／機器視覺平台", "track": "客戶導入、毛利率"}, {"rank": "07", "code": "2397", "name": "友通", "market": "上市", "tag": "", "role": "嵌入式平台／工業運算", "track": "設計導入、訂單回升"}, {"rank": "08", "code": "3022", "name": "威強電", "market": "上市", "tag": "", "role": "AI工業電腦／醫療運算", "track": "AI系統、產品組合"}, {"rank": "09", "code": "3479", "name": "安勤", "market": "上櫃", "tag": "", "role": "嵌入式／醫療AI平台", "track": "醫療出貨、AI導入"}, {"rank": "10", "code": "3583", "name": "融程電", "market": "上市", "tag": "", "role": "強固型電腦／邊緣AI", "track": "高階產品、客戶擴張"}]}, {"key": "smart_mfg", "seq": "04 / 06", "name": "智慧製造", "sub_sector": "2027 AI應用｜智慧製造", "accent": "#EA580C", "thesis": "關注降本、良率與缺工需求，推動工廠規模部署", "warning": "半導體擴產與 AI 應用需求可能重疊，須分辨成長來源。", "sources": "deltaww.com | mirle.com.tw | gutc.com.tw | 公司公開資料", "stocks": [{"rank": "01", "code": "2308", "name": "台達電", "market": "上市", "tag": "", "role": "控制系統／工業自動化", "track": "自動化成長、系統加值"}, {"rank": "02", "code": "2395", "name": "研華", "market": "上市", "tag": "", "role": "工業物聯網／邊緣AI", "track": "工廠導入、軟硬整合"}, {"rank": "03", "code": "2464", "name": "盟立", "market": "上市", "tag": "", "role": "廠內物流／整廠自動化", "track": "在手訂單、驗收毛利"}, {"rank": "04", "code": "6739", "name": "竹陞科技", "market": "上櫃", "tag": "", "role": "機聯網／設備監控", "track": "客戶擴廠、軟體複製"}, {"rank": "05", "code": "5209", "name": "新鼎", "market": "上櫃", "tag": "", "role": "製程控制／AI優化", "track": "平台導入、維運收入"}, {"rank": "06", "code": "2359", "name": "所羅門", "market": "上市", "tag": "", "role": "AI視覺／機器人整合", "track": "視覺訂單、業務占比"}, {"rank": "07", "code": "3455", "name": "由田", "market": "上櫃", "tag": "", "role": "機器視覺／AOI檢測", "track": "設備訂單、客戶驗收"}, {"rank": "08", "code": "3563", "name": "牧德", "market": "上市", "tag": "", "role": "PCB／載板光學檢測", "track": "高階設備、產品毛利"}, {"rank": "09", "code": "6125", "name": "廣運", "market": "上櫃", "tag": "", "role": "智慧倉儲／物流整合", "track": "專案驗收、系統獲利"}, {"rank": "10", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "工業AI運算／控制", "track": "設備導入、量產出貨"}]}, {"key": "robotics", "seq": "05 / 06", "name": "機器人", "sub_sector": "2027 AI應用｜機器人", "accent": "#059669", "thesis": "關注感知、運算、控制與傳動，從驗證走向量產", "warning": "工業機器人不等於人形機器人；送樣不等於大量營收。", "sources": "hiwin.tw | hiwinmikro.tw | chieftek.com | 公司公開資料", "stocks": [{"rank": "01", "code": "2049", "name": "上銀", "market": "上市", "tag": "", "role": "螺桿／滑軌／致動模組", "track": "量產出貨、機器人占比"}, {"rank": "02", "code": "2308", "name": "台達電", "market": "上市", "tag": "", "role": "伺服控制／機器人系統", "track": "自動化訂單、系統整合"}, {"rank": "03", "code": "2359", "name": "所羅門", "market": "上市", "tag": "", "role": "機器人視覺／辨識軟體", "track": "付費部署、重複訂單"}, {"rank": "04", "code": "4576", "name": "大銀微系統", "market": "上市", "tag": "", "role": "馬達／驅動器／定位", "track": "機器人訂單、產品組合"}, {"rank": "05", "code": "1597", "name": "直得", "market": "上市", "tag": "", "role": "微型滑軌／機械手臂", "track": "量產客戶、精密應用"}, {"rank": "06", "code": "4583", "name": "精銳", "market": "上市", "tag": "", "role": "精密減速機", "track": "機器人應用、出貨組合"}, {"rank": "07", "code": "2464", "name": "盟立", "market": "上市", "tag": "", "role": "場域整合／關節件布局", "track": "客戶驗證、量產貢獻"}, {"rank": "08", "code": "8234", "name": "新漢", "market": "上櫃", "tag": "", "role": "機器人控制／邊緣AI", "track": "控制器導入、量產案"}, {"rank": "09", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "機器人運算平台", "track": "平台採用、實際出貨"}, {"rank": "10", "code": "4540", "name": "全球傳動", "market": "上市", "tag": "", "role": "螺桿／滑軌／傳動元件", "track": "送樣轉量產、獲利改善"}]}, {"key": "smart_health", "seq": "06 / 06", "name": "智慧醫療", "sub_sector": "2027 AI應用｜智慧醫療", "accent": "#0284C7", "thesis": "關注臨床流程整合，能否形成持續付費與獲利", "warning": "大型集團多屬延伸布局，醫療 AI 未必是主要獲利來源。", "sources": "onyx-healthcare.com | ebmtech.com | miis.com.tw | 公司公開資料", "stocks": [{"rank": "01", "code": "6569", "name": "醫揚", "market": "上櫃", "tag": "專業", "role": "醫療AI運算平台", "track": "醫療AI出貨、產品毛利"}, {"rank": "02", "code": "8409", "name": "商之器", "market": "上櫃", "tag": "專業", "role": "影像系統與AI整合", "track": "付費院所、維運收入"}, {"rank": "03", "code": "6796", "name": "晉弘", "market": "上市", "tag": "專業", "role": "眼科影像與AI篩檢", "track": "認證、付費採用"}, {"rank": "04", "code": "2395", "name": "研華", "market": "上市", "tag": "平台", "role": "醫療邊緣AI", "track": "醫療設計導入、量產"}, {"rank": "05", "code": "3479", "name": "安勤", "market": "上櫃", "tag": "平台", "role": "醫療電腦與AI", "track": "醫療訂單、AI占比"}, {"rank": "06", "code": "2352", "name": "佳世達", "market": "上市", "tag": "集團", "role": "醫療設備與醫院", "track": "醫療獲利、整合效益"}, {"rank": "07", "code": "2357", "name": "華碩", "market": "上市", "tag": "集團", "role": "AICS與醫療軟體", "track": "付費院所、軟體收入"}, {"rank": "08", "code": "3022", "name": "威強電", "market": "上市", "tag": "平台", "role": "醫療AI電腦", "track": "客戶導入、量產出貨"}, {"rank": "09", "code": "2324", "name": "仁寶", "market": "上市", "tag": "集團", "role": "智慧醫院與醫療AI", "track": "商業落地、營收貢獻"}, {"rank": "10", "code": "2382", "name": "廣達", "market": "上市", "tag": "集團", "role": "智慧病房與醫療AI", "track": "導入規模、獲利貢獻"}]}]};
+    let activeAi2027Key = "enterprise_sw";
+
+    function ensureAllenTaxonomyCategory() {
+      if (!TAXONOMY || !Array.isArray(TAXONOMY.categories)) return;
+      if (TAXONOMY.categories.some(c => c.cat_id === "⑭")) return;
+      TAXONOMY.categories.push({
+        cat_id: "⑭",
+        cat_name: "2027 AI 應用擴散（Allen 觀察）",
+        sub_sectors: ALLEN_AI_2027.domains.map(d => ({
+          sub_sector: d.sub_sector,
+          constituents: d.stocks.map(s => ({
+            ticker: s.code,
+            name: s.name,
+            market: s.market
+          }))
+        }))
+      });
+      if (typeof rebuildDerivedMaps === "function") rebuildDerivedMaps();
+    }
+
+    function renderAi2027() {
+      const tabsEl = document.getElementById("ai2027-domain-tabs");
+      const cardEl = document.getElementById("ai2027-detail-card");
+      if (!tabsEl || !cardEl) return;
+
+      tabsEl.innerHTML = ALLEN_AI_2027.domains.map(d => {
+        const active = d.key === activeAi2027Key;
+        const perf = (typeof SUB_SECTOR_PERF !== "undefined" && SUB_SECTOR_PERF[d.sub_sector]) ? SUB_SECTOR_PERF[d.sub_sector] : null;
+        const perfBadge = perf
+          ? `<span class="text-[11px] font-mono ${perf.d5 >= 0 ? 'text-[#C53030]' : 'text-[#2F855A]'}">5日 ${perf.d5 >= 0 ? '+' : ''}${perf.d5.toFixed(1)}%</span>`
+          : `<span class="text-[11px] text-[#7D888E]">10 檔觀察</span>`;
+        return `
+          <button type="button" data-ai-domain="${d.key}"
+            class="text-left px-3.5 py-3 rounded-xl border transition ${active ? 'bg-[#103744] text-white border-[#103744] shadow-sm' : 'bg-white text-[#1D2B32] border-[#E5DEC9] hover:border-[#103744]'}">
+            <div class="flex items-center justify-between text-[11px] ${active ? 'text-[#9CC3CF]' : 'text-[#7D888E]'}">
+              <span>${d.seq}</span>
+              ${active ? '<span class="text-[#7DD3FC]">● 檢視中</span>' : ''}
+            </div>
+            <div class="font-bold text-sm mt-0.5">${d.name}</div>
+            <div class="mt-1">${active ? '<span class="text-[11px] text-[#DCE7EA]">10 檔潛力名單</span>' : perfBadge}</div>
+          </button>`;
+      }).join("");
+
+      tabsEl.querySelectorAll("[data-ai-domain]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeAi2027Key = btn.dataset.aiDomain;
+          renderAi2027();
+        });
+      });
+
+      const dom = ALLEN_AI_2027.domains.find(d => d.key === activeAi2027Key) || ALLEN_AI_2027.domains[0];
+      const hasLivePreset = typeof COMPARE_PRESETS !== "undefined" && Object.values(COMPARE_PRESETS).some(p => p.title === dom.sub_sector);
+
+      const rowsHtml = dom.stocks.map((s, idx) => {
+        const isTop3 = idx < 3;
+        const snap = (typeof STOCK_SNAPSHOTS !== "undefined" && STOCK_SNAPSHOTS[s.code]) ? STOCK_SNAPSHOTS[s.code] : null;
+        const pxHtml = snap && snap.close
+          ? `<span class="font-mono text-xs text-[#1D2B32]">${snap.close}</span> <span class="font-mono text-[11px] ${snap.d1 >= 0 ? 'text-[#C53030]' : 'text-[#2F855A]'}">(${snap.d1 >= 0 ? '+' : ''}${Number(snap.d1).toFixed(2)}%)</span>`
+          : `<span class="text-[11px] text-[#9AA5AA]">排程更新</span>`;
+        const tagHtml = s.tag
+          ? `<span class="inline-block mr-1.5 px-1.5 py-0.5 rounded text-[11px] font-semibold bg-[#E6F4F1] text-[#0F766E]">${s.tag}</span>`
+          : "";
+        const inWatch = (typeof state !== "undefined" && state.favStocks && state.favStocks.has(s.code));
+        return `
+          <tr class="border-t border-[#F0EAE0] hover:bg-[#FAF6EE]/70 transition ${isTop3 ? 'bg-[#FFFDF5]' : ''}">
+            <td class="px-3 py-2.5 text-center font-mono text-xs font-bold ${isTop3 ? 'text-[#B45309]' : 'text-[#6B767C]'}">${s.rank}</td>
+            <td class="px-3 py-2.5">
+              <button type="button" class="ai-open-stock text-left group" data-ticker="${s.code}" data-name="${s.name}">
+                <div class="font-bold text-sm text-[#103744] group-hover:underline">${s.name}</div>
+                <div class="text-[11px] font-mono text-[#6B767C]">${s.code} · ${s.market}</div>
+              </button>
+            </td>
+            <td class="px-3 py-2.5 text-xs sm:text-sm text-[#1D2B32]">${tagHtml}${s.role}</td>
+            <td class="px-3 py-2.5 text-xs sm:text-sm text-[#3F4D54]">${s.track}</td>
+            <td class="px-3 py-2.5 text-right whitespace-nowrap">${pxHtml}</td>
+            <td class="px-3 py-2.5 text-right whitespace-nowrap">
+              <button type="button" class="ai-watch-btn px-2 py-1 rounded-md text-xs border transition ${inWatch ? 'bg-[#103744] text-white border-[#103744]' : 'border-[#D5CCB8] text-[#103744] hover:bg-[#FAF6EE]'}" data-ticker="${s.code}">
+                ${inWatch ? '★ 已自選' : '☆ 自選'}
+              </button>
+            </td>
+          </tr>`;
+      }).join("");
+
+      cardEl.innerHTML = `
+        <div class="px-5 py-4 border-b border-[#EFE9DB] flex flex-wrap items-center justify-between gap-3 bg-[#FCFBF7]">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded text-xs font-bold text-white" style="background:${dom.accent}">${dom.seq}</span>
+              <h3 class="text-lg font-bold text-[#103744]">${dom.name}｜台股 10 檔潛力觀察名單</h3>
+            </div>
+            <p class="text-sm text-[#1D2B32] mt-1 font-medium">研究主張：${dom.thesis}</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="btn-ai2027-compare" class="px-3.5 py-2 rounded-lg bg-[#103744] text-white text-xs font-semibold hover:bg-[#184F61] transition">
+              📈 開啟此領域比較圖 / 影片
+            </button>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-[#F6F1E6] text-[11px] font-semibold text-[#5B666C] uppercase tracking-wider">
+                <th class="px-3 py-2.5 text-center w-12">序</th>
+                <th class="px-3 py-2.5">企業 / 代號</th>
+                <th class="px-3 py-2.5">核心角色</th>
+                <th class="px-3 py-2.5">追蹤重點</th>
+                <th class="px-3 py-2.5 text-right">最新收盤</th>
+                <th class="px-3 py-2.5 text-right w-24">操作</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+        <div class="px-5 py-3.5 bg-[#FAF6EE] border-t border-[#EFE9DB] space-y-1.5 text-xs">
+          <div class="text-[#9A3412] font-medium">⚠ 提醒：${dom.warning}</div>
+          <div class="text-[#7D888E] flex flex-wrap justify-between gap-2">
+            <span>${ALLEN_AI_2027.footnote}</span>
+            <span>來源：${dom.sources}</span>
+          </div>
+        </div>`;
+
+      cardEl.querySelectorAll(".ai-open-stock").forEach(btn => {
+        btn.addEventListener("click", () => {
+          if (typeof openStockModal === "function") openStockModal(btn.dataset.ticker, dom.sub_sector);
+        });
+      });
+      cardEl.querySelectorAll(".ai-watch-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const tk = btn.dataset.ticker;
+          if (state.favStocks.has(tk)) {
+            state.favStocks.delete(tk);
+            showToast(`已移出自選：${tk}`);
+          } else {
+            state.favStocks.add(tk);
+            showToast(`已加入自選：${tk}`);
+          }
+          if (typeof saveFavs === "function") saveFavs();
+          renderAi2027();
+        });
+      });
+      const cmpBtn = document.getElementById("btn-ai2027-compare");
+      if (cmpBtn) {
+        cmpBtn.addEventListener("click", () => {
+          if (typeof openCompareModal === "function") {
+            openCompareModal(hasLivePreset ? dom.sub_sector : (dom.key === "robotics" ? "robot_motion" : undefined));
+            if (!hasLivePreset && typeof showToast === "function") {
+              showToast("提示：部署至 GitHub Actions 跑完 60 日回補後，此按鈕將直接開啟「" + dom.name + "」10 檔實測曲線。");
+            }
+          }
+        });
+      }
+    }
+
+    ensureAllenTaxonomyCategory();
+    renderHeaderBenchmark();
+    renderAi2027();
+    initCategoryControls();
+    updateWatchlistBadge();
+    renderObserver();
+    renderFlow();
+    renderStocks();
+
+  
+    function normalizeTaxonomyPayload(raw) {
+      if (!raw) return null;
+      if (Array.isArray(raw.categories)) return raw;
+      if (Array.isArray(raw.master_124)) {
+        const categories = raw.master_124.map(grp => {
+          const gname = String(grp.group || "").trim();
+          const cat_id = gname ? gname[0] : "";
+          const cat_name = gname.length > 1 ? gname.slice(1).trim() : gname;
+          const sub_sectors = (grp.items || []).map(it => ({
+            sub_sector: String(it.item || "").trim(),
+            constituents: (it.constituents || []).map(c => ({
+              ticker: String(c.code || "").trim(),
+              name: String(c.name || "").trim(),
+              market: String(c.market || "上市").trim()
+            }))
+          }));
+          return { cat_id, cat_name, sub_sectors };
+        });
+        return { categories };
+      }
+      return null;
+    }
+
+    function hydrateCompareFromLiveHistory(cmpHist) {
+      if (!cmpHist || !Array.isArray(cmpHist.dates) || cmpHist.dates.length < 2) return false;
+      const fullDates = cmpHist.dates;
+      const shortDates = fullDates.map(d => {
+        const parts = String(d).split(/[\/-]/);
+        return parts.length >= 3 ? `${parts[1]}/${parts[2]}` : d;
+      });
+      const rawTaiex = cmpHist.taiex || [];
+      const firstTaiex = rawTaiex.find(v => typeof v === "number" && v > 0);
+      if (!firstTaiex) return false;
+
+      const taiexCum = [];
+      let lastT = firstTaiex;
+      for (let i = 0; i < fullDates.length; i++) {
+        const v = (typeof rawTaiex[i] === "number" && rawTaiex[i] > 0) ? rawTaiex[i] : lastT;
+        lastT = v;
+        taiexCum.push(Number((((v / firstTaiex) - 1) * 100).toFixed(2)));
+      }
+
+      // Build ticker metadata lookup from TAXONOMY
+      const metaByTicker = {};
+      (TAXONOMY.categories || []).forEach(cat => {
+        (cat.sub_sectors || []).forEach(sub => {
+          (sub.constituents || []).forEach(c => {
+            if (!metaByTicker[c.ticker]) {
+              metaByTicker[c.ticker] = { name: c.name, sub_sector: sub.sub_sector, market: c.market };
+            }
+          });
+        });
+      });
+
+      const liveStockSeries = {};
+      const newGroundedMap = {};
+      let colorCounter = 0;
+
+      Object.entries(cmpHist.stocks || {}).forEach(([tk, closes]) => {
+        if (!Array.isArray(closes) || closes.length !== fullDates.length) return;
+        const firstIdx = closes.findIndex(v => typeof v === "number" && v > 0);
+        if (firstIdx < 0) return;
+        const basePx = closes[firstIdx];
+        const cumArr = [];
+        const dateMap = {};
+        let lastPx = basePx;
+        for (let i = 0; i < fullDates.length; i++) {
+          if (i < firstIdx) {
+            cumArr.push(0);
+          } else {
+            const px = (typeof closes[i] === "number" && closes[i] > 0) ? closes[i] : lastPx;
+            lastPx = px;
+            const pct = Number((((px / basePx) - 1) * 100).toFixed(2));
+            cumArr.push(pct);
+            dateMap[shortDates[i]] = pct;
+          }
+        }
+        const meta = metaByTicker[tk] || { name: tk, sub_sector: "台股個股" };
+        const color = EXTRA_PALETTE[colorCounter % EXTRA_PALETTE.length];
+        colorCounter++;
+        liveStockSeries[tk] = { id: tk, name: meta.name, color, values: cumArr };
+        newGroundedMap[tk] = {
+          id: tk,
+          name: meta.name,
+          color,
+          presetKey: "sub_" + meta.sub_sector,
+          presetTitle: meta.sub_sector,
+          dates: shortDates,
+          dateMap
+        };
+      });
+
+      const liveStockCount = Object.keys(newGroundedMap).length;
+      if (liveStockCount < 5) return false;
+
+      // Replace presets with all 124 sub-sectors backed by live 60-day history
+      Object.keys(COMPARE_PRESETS).forEach(k => delete COMPARE_PRESETS[k]);
+      let firstKey = null;
+      (TAXONOMY.categories || []).forEach(cat => {
+        (cat.sub_sectors || []).forEach(sub => {
+          const matched = [];
+          const seenTk = new Set();
+          (sub.constituents || []).forEach(c => {
+            if (liveStockSeries[c.ticker] && !seenTk.has(c.ticker)) {
+              seenTk.add(c.ticker);
+              matched.push({
+                ...liveStockSeries[c.ticker],
+                color: EXTRA_PALETTE[matched.length % EXTRA_PALETTE.length]
+              });
+            }
+          });
+          if (matched.length === 0) return;
+          const pkey = "sub_" + sub.sub_sector;
+          if (!firstKey) firstKey = pkey;
+          COMPARE_PRESETS[pkey] = {
+            title: sub.sub_sector,
+            dates: shortDates,
+            fullDates,
+            taiex: taiexCum,
+            series: matched.slice(0, 12)
+          };
+        });
+      });
+
+      if (!firstKey) return false;
+      GROUNDED_DAILY_MAP = newGroundedMap;
+      IS_LIVE_COMPARE_HISTORY = true;
+
+      // Repopulate #cmp-preset-select with all live sub-sectors
+      const presetSel = document.getElementById("cmp-preset-select");
+      if (presetSel) {
+        const rangeLabel = `${shortDates[0]}～${shortDates[shortDates.length - 1]}`;
+        presetSel.innerHTML = Object.entries(COMPARE_PRESETS).map(([k, p]) =>
+          `<option value="${k}">族群：${p.title}（${rangeLabel}）</option>`
+        ).join("");
+        const preferred = Object.keys(COMPARE_PRESETS).find(k => k.includes("機器人｜傳動與精密運動")) || firstKey;
+        cmpState.presetKey = preferred;
+        presetSel.value = preferred;
+      }
+
+      const footerNote = document.getElementById("cmp-footer-note");
+      if (footerNote) {
+        footerNote.textContent = `已載入 GitHub Actions 盤後逐日歷史（${fullDates[0]} ～ ${fullDates[fullDates.length - 1]}，共 ${fullDates.length} 個交易日、${liveStockCount} 檔台股、${Object.keys(COMPARE_PRESETS).length} 個細產業），支援任意個股／族群跨類別疊加與影片錄製。`;
+      }
+      return true;
+    }
+
     async function loadRemoteData() {
       if (window.location.protocol === "file:") return;
       try {
-        const [indRes, latestRes] = await Promise.allSettled([
+        const [indRes, latestRes, cmpRes] = await Promise.allSettled([
           fetch("./data/industries.json", { cache: "no-store" }),
-          fetch("./data/latest.json", { cache: "no-store" })
+          fetch("./data/latest.json", { cache: "no-store" }),
+          fetch("./data/compare_history.json", { cache: "no-store" })
         ]);
 
         let updated = false;
@@ -1588,9 +3132,13 @@
             if (latest.stock_flow_buy) STOCK_FLOW_BUY = latest.stock_flow_buy;
             if (latest.stock_flow_sell) STOCK_FLOW_SELL = latest.stock_flow_sell;
             if (latest.stock_snapshots) STOCK_SNAPSHOTS = latest.stock_snapshots;
-            rebuildDerivedMaps();
+            if (typeof rebuildDerivedMaps === "function") rebuildDerivedMaps();
             updated = true;
           }
+        }
+        if (cmpRes.status === "fulfilled" && cmpRes.value.ok) {
+          const cmpHist = await cmpRes.value.json();
+          hydrateCompareFromLiveHistory(cmpHist);
         }
         if (updated) {
           renderHeaderBenchmark();
@@ -1606,16 +3154,7 @@
         console.warn("Remote data fetch skipped, using embedded snapshot:", err);
       }
     }
-
-    // Init
-    renderHeaderBenchmark();
-    initCategoryControls();
-    updateWatchlistBadge();
-    renderObserver();
-    renderFlow();
-    renderStocks();
     loadRemoteData();
-
   </script>
 </body>
 </html>
