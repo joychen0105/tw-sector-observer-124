@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台美股 ①～⑬ 產業觀測系統原型 — 2026/12/22 盤後</title>
+  <title>台美股 ①～⑭ 產業觀測系統原型 — 台股每日盤後</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
     :root {
@@ -80,7 +80,7 @@
           </div>
           <div class="truncate">
             <div class="text-sm sm:text-base font-bold tracking-wide text-[#FAF6EE] leading-tight">台美股產業觀測系統</div>
-            <div class="text-[11px] text-[#B8CBD1] hidden sm:block">①～⑬ 全市場分類架構・互動原型</div>
+            <div class="text-[11px] text-[#B8CBD1] hidden sm:block">①～⑭ 全市場分類架構・互動原型</div>
           </div>
         </div>
 
@@ -90,7 +90,7 @@
           <button type="button" data-tab="flow" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">產業動態</button>
           <button type="button" data-tab="stocks" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">個股動態</button>
           <button type="button" data-tab="ai2027" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">2027 AI 應用</button>
-          <button type="button" data-tab="directory" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">①～⑬ 分類目錄</button>
+          <button type="button" data-tab="directory" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white">①～⑭ 分類目錄</button>
           <button type="button" data-tab="watchlist" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium text-[#D8E5E9] hover:text-white flex items-center gap-1.5">
             自選清單
             <span id="watchlist-badge" class="text-[11px] px-1.5 py-0.5 rounded-full bg-[#B68940] text-white font-semibold tabular-nums">0</span>
@@ -118,7 +118,7 @@
         <button type="button" data-tab="observer" class="nav-btn active px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">產業觀測</button>
         <button type="button" data-tab="flow" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">產業動態</button>
         <button type="button" data-tab="stocks" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">個股動態</button>
-        <button type="button" data-tab="directory" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">①～⑬ 分類</button>
+        <button type="button" data-tab="directory" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">①～⑭ 分類</button>
         <button type="button" data-tab="watchlist" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0 flex items-center gap-1">
           自選
           <span id="watchlist-badge-mobile" class="text-[10px] px-1.5 py-0.2 rounded-full bg-[#B68940] text-white tabular-nums">0</span>
@@ -137,10 +137,10 @@
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap items-center gap-2">
             <select id="obs-cat-filter" class="text-sm bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg px-3 py-1.5 text-[#1F2A30] font-medium focus:outline-none focus:border-[#103744]">
-              <option value="ALL">全部主產業（①～⑬）</option>
+              <option value="ALL">全部主產業（①～⑭）</option>
             </select>
             <div class="inline-flex rounded-lg border border-[#D8CEB8] bg-[#FAF6EE] p-0.5 text-xs">
-              <button id="obs-scope-measured" type="button" class="px-2.5 py-1 rounded-md font-semibold bg-[#103744] text-[#FAF6EE] transition">12/22 實測數據</button>
+              <button id="obs-scope-measured" type="button" class="px-2.5 py-1 rounded-md font-semibold bg-[#103744] text-[#FAF6EE] transition">最新盤後有數據</button>
               <button id="obs-scope-all" type="button" class="px-2.5 py-1 rounded-md font-medium text-[#5B666C] hover:text-[#103744] transition">全部 130 細產業</button>
             </div>
             <div class="relative">
@@ -227,11 +227,11 @@
       <div class="bg-white rounded-xl border border-[#E5DEC9] p-3.5 sm:p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-sm font-bold text-[#103744]">近 5 日三大法人買賣超排行</span>
-          <span class="text-xs px-2 py-0.5 rounded-full bg-[#F6ECD6] text-[#8A6425] font-medium">2026/12/22 實測數據</span>
+          <span class="live-date-badge text-xs px-2 py-0.5 rounded-full bg-[#F6ECD6] text-[#8A6425] font-medium">最新盤後數據</span>
         </div>
         <div class="flex flex-wrap items-center gap-2">
           <select id="flow-cat-filter" class="text-sm bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg px-3 py-1.5 text-[#1F2A30] font-medium focus:outline-none focus:border-[#103744]">
-            <option value="ALL">全部主產業（①～⑬）</option>
+            <option value="ALL">全部主產業（①～⑭）</option>
           </select>
           <input id="flow-search" type="text" placeholder="篩選細產業名稱..." class="text-sm bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg px-3 py-1.5 w-44 sm:w-52 focus:outline-none focus:border-[#103744]" />
         </div>
@@ -270,11 +270,11 @@
       <div class="bg-white rounded-xl border border-[#E5DEC9] p-3.5 sm:p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-sm font-bold text-[#103744]">個股動態・近 5 日法人買賣超排行</span>
-          <span class="text-xs px-2 py-0.5 rounded-full bg-[#F6ECD6] text-[#8A6425] font-medium">2026/12/22 實測數據</span>
+          <span class="live-date-badge text-xs px-2 py-0.5 rounded-full bg-[#F6ECD6] text-[#8A6425] font-medium">最新盤後數據</span>
         </div>
         <div class="flex flex-wrap items-center gap-2">
           <select id="stocks-cat-filter" class="text-sm bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg px-3 py-1.5 text-[#1F2A30] font-medium focus:outline-none focus:border-[#103744]">
-            <option value="ALL">全部主產業（①～⑬）</option>
+            <option value="ALL">全部主產業（①～⑭）</option>
           </select>
           <input id="stocks-search" type="text" placeholder="搜尋股票、代號或細產業..." class="text-sm bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg px-3 py-1.5 w-48 sm:w-56 focus:outline-none focus:border-[#103744]" />
         </div>
@@ -307,7 +307,7 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 3: ①～⑬ 完整分類目錄 ==================== -->
+    <!-- ==================== TAB 3: ①～⑭ 完整分類目錄 ==================== -->
     <section id="view-directory" class="hidden space-y-4">
       <!-- KPI Strip -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -378,41 +378,25 @@
     </section>
 
 
-    <!-- TAB: 2027 AI 應用（Allen 產業觀察） -->
+    <!-- TAB: 2027 AI 應用 -->
     <section id="view-ai2027" class="tab-view hidden space-y-5">
-      <!-- Allen 宣言與核心架構卡 -->
-      <div class="rounded-2xl bg-[#103744] text-[#FAF6EE] p-5 sm:p-6 shadow-sm border border-[#1E4F5E]">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <div class="flex items-center gap-2">
-            <span class="px-2.5 py-0.5 rounded-full bg-[#1C5568] text-[#7DD3FC] text-xs font-semibold tracking-wide">2027 起｜AI 產業觀察</span>
-            <span class="text-xs text-[#BFD3D9]">資料整理：2026/12/25 · Allen 產業觀察</span>
+      <!-- 2027 AI 應用概要卡 -->
+      <div class="rounded-2xl bg-[#103744] text-[#FAF6EE] px-5 py-4 shadow-sm border border-[#1E4F5E]">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#1C5568] text-[#7DD3FC] text-xs font-semibold">2027 AI 應用擴散</span>
+            <h2 class="text-base sm:text-lg font-bold tracking-tight text-white">從算力建設走向六大應用落地</h2>
           </div>
-          <span class="text-xs px-2.5 py-1 rounded-full bg-[#FAF6EE]/10 text-[#FAF6EE]">6 大應用領域 · 60 筆觀察（46 檔去重台股，已納入第 ⑭ 大類）</span>
+          <span class="text-xs px-2.5 py-0.5 rounded-full bg-[#FAF6EE]/10 text-[#DCE7EA]">6 大領域 · 60 筆觀察（46 檔去重台股，已納入第 ⑭ 大類）</span>
         </div>
-        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white">從算力建設走向 AI 應用擴散：尋找下一階段市場主流候選</h2>
-        <div class="mt-3 grid grid-cols-1 lg:grid-cols-2 gap-4 text-sm leading-relaxed text-[#E3EEF2]">
-          <p>過去幾年，AI 投資主要集中於算力與資料中心建設。隨著模型能力提升、推論成本下降，以及企業對效率與自動化的需求增加，AI 的商業機會有望進一步擴散至企業軟體、資安、邊緣運算、智慧製造、機器人與智慧醫療等領域。</p>
-          <p>2027 年起，我會特別關注那些從試驗導入走向規模部署、開始產生持續收入，而且相關業務已足以帶動整體獲利成長的企業。當營運證據改善，同時出現獲利預期上修與產業相對強勢，這些族群就具備成為下一階段市場重要主流的條件。</p>
-        </div>
-        <div class="mt-4 pt-4 border-t border-[#1E4F5E] grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
-          <div class="bg-[#0B2A35] rounded-xl px-4 py-3">
-            <div class="text-[#94B8C4] font-medium mb-1.5">2027 起重點關注進程</div>
-            <div class="flex flex-wrap items-center gap-2 font-semibold text-white">
-              <span class="px-2.5 py-1 rounded-lg bg-[#164A5B]">試驗導入</span>
-              <span class="text-[#7DD3FC]">→</span>
-              <span class="px-2.5 py-1 rounded-lg bg-[#164A5B]">規模部署</span>
-              <span class="text-[#7DD3FC]">→</span>
-              <span class="px-2.5 py-1 rounded-lg bg-[#0D9488] text-white">持續收入（帶動整體獲利成長）</span>
-            </div>
-          </div>
-          <div class="bg-[#0B2A35] rounded-xl px-4 py-3">
-            <div class="text-[#94B8C4] font-medium mb-1.5">成為市場重要主流的三個交會條件</div>
-            <div class="flex flex-wrap items-center gap-2 font-semibold text-[#FDE68A]">
-              <span class="px-2.5 py-1 rounded-lg bg-[#1E3A46] border border-[#F59E0B]/40">1. 營運證據改善</span>
-              <span class="px-2.5 py-1 rounded-lg bg-[#1E3A46] border border-[#F59E0B]/40">2. 獲利預期上修</span>
-              <span class="px-2.5 py-1 rounded-lg bg-[#1E3A46] border border-[#F59E0B]/40">3. 產業相對強勢</span>
-            </div>
-          </div>
+        <p class="mt-2 text-xs sm:text-sm leading-relaxed text-[#D8E7EC]">
+          隨模型能力提升與推論成本下降，AI 商業機會正由資料中心算力擴散至企業軟體、資安、邊緣運算、智慧製造、機器人與智慧醫療。2027 年起重點追蹤由「試驗導入 → 規模部署 → 持續收入」轉化並帶動獲利的企業。
+        </p>
+        <div class="mt-2.5 flex flex-wrap items-center gap-2 text-[11px]">
+          <span class="text-[#94B8C4] font-medium">主流交會條件：</span>
+          <span class="px-2 py-0.5 rounded-md bg-[#0B2A35] border border-[#F59E0B]/40 text-[#FDE68A] font-medium">1. 營運證據改善</span>
+          <span class="px-2 py-0.5 rounded-md bg-[#0B2A35] border border-[#F59E0B]/40 text-[#FDE68A] font-medium">2. 獲利預期上修</span>
+          <span class="px-2 py-0.5 rounded-md bg-[#0B2A35] border border-[#F59E0B]/40 text-[#FDE68A] font-medium">3. 產業相對強勢</span>
         </div>
       </div>
 
@@ -426,7 +410,7 @@
 
   <!-- Footer -->
   <footer class="border-t border-[#E5DEC9] bg-[#F4EEE0]/70 py-3 px-4 text-center text-xs text-[#667278]">
-    介面原型採用 ①～⑬ 完整分類架構與 2026/12/22 盤後實測數據；未收錄當日漲跌之細產業標示「—」，待串接 GitHub Actions + TWSE/TPEx 盤後 API 自動更新。
+    介面原型採用 ①～⑭ 完整分類架構與 2026/12/22 盤後實測數據；未收錄當日漲跌之細產業標示「—」，待串接 GitHub Actions + TWSE/TPEx 盤後 API 自動更新。
   </footer>
 
   <!-- ==================== STOCK DETAIL MODAL ==================== -->
@@ -471,7 +455,7 @@
         <button id="btn-close-info" type="button" class="text-[#D8E5E9] hover:text-white text-lg">✕</button>
       </div>
       <div class="p-5 space-y-3 text-sm text-[#313E44] leading-relaxed">
-        <p><strong>1. 完整分類內嵌：</strong>已載入 ①～⑬ 共 13 大產業、124 個細產業與 523 筆台美股成分股。你可點擊右上角「匯入 JSON」隨時換上更新後的分類檔。</p>
+        <p><strong>1. 完整分類內嵌：</strong>已載入 ①～⑭ 共 13 大產業、124 個細產業與 523 筆台美股成分股。你可點擊右上角「匯入 JSON」隨時換上更新後的分類檔。</p>
         <p><strong>2. 100% 實測數據原則：</strong>2026/12/22 大盤基準、12 個 4/4 強勢細產業、40 筆近 5 日法人買賣超排行，以及 1519 華城與機器人／PCB 個股數據均來自實測資料；其餘尚未串接 API 的標的顯示「—」，絕不虛構行情。</p>
         <p><strong>3. GitHub 自動化部署就緒：</strong>確認這個介面風格後，即可直接打包為 GitHub Pages（或私密 Cloudflare Pages）＋ GitHub Actions 每日盤後自動抓取 TWSE/TPEx API 的完整專案。</p>
       </div>
@@ -745,7 +729,7 @@
       const flowSel = document.getElementById("flow-cat-filter");
       const pillsWrap = document.getElementById("dir-cat-pills");
 
-      const optsHtml = ['<option value="ALL">全部主產業（①～⑬）</option>']
+      const optsHtml = ['<option value="ALL">全部主產業（①～⑭）</option>']
         .concat((TAXONOMY.categories || []).map(c =>
           `<option value="${escapeHtml(c.category_id)}">${escapeHtml(c.category_id)} ${escapeHtml(c.category_name)}</option>`
         )).join("");
@@ -758,7 +742,7 @@
       flowSel.value = state.flowCat;
       stocksSel.value = state.stocksCat;
 
-      const pillBtns = [`<button type="button" data-dircat="ALL" class="px-2.5 py-1 rounded-full text-xs font-semibold transition ${state.dirCat === 'ALL' ? 'bg-[#103744] text-[#FAF6EE]' : 'bg-[#F3EDE0] text-[#4B585E] hover:bg-[#E5DEC9]'}">全部 ①～⑬</button>`];
+      const pillBtns = [`<button type="button" data-dircat="ALL" class="px-2.5 py-1 rounded-full text-xs font-semibold transition ${state.dirCat === 'ALL' ? 'bg-[#103744] text-[#FAF6EE]' : 'bg-[#F3EDE0] text-[#4B585E] hover:bg-[#E5DEC9]'}">全部 ①～⑭</button>`];
       (TAXONOMY.categories || []).forEach(c => {
         const active = state.dirCat === c.category_id;
         pillBtns.push(`<button type="button" data-dircat="${escapeHtml(c.category_id)}" class="px-2.5 py-1 rounded-full text-xs font-medium transition ${active ? 'bg-[#103744] text-[#FAF6EE]' : 'bg-[#F3EDE0] text-[#4B585E] hover:bg-[#E5DEC9]'}">${escapeHtml(c.category_id)} ${escapeHtml(c.category_name)}</button>`);
@@ -1696,6 +1680,12 @@
     }
 
     function renderHeaderBenchmark() {
+      const _shortDt = (MARKET_BENCHMARK && MARKET_BENCHMARK.date) ? String(MARKET_BENCHMARK.date).slice(5) : "";
+      const _scopeBtn = document.getElementById("obs-scope-measured");
+      if (_scopeBtn) _scopeBtn.textContent = _shortDt ? `${_shortDt} 有數據` : "最新盤後有數據";
+      document.querySelectorAll(".live-date-badge").forEach(el => {
+        el.textContent = (MARKET_BENCHMARK && MARKET_BENCHMARK.date) ? `${MARKET_BENCHMARK.date} 盤後數據` : "最新盤後數據";
+      });
       const b = MARKET_BENCHMARK || {};
       const badgeEl = document.getElementById("header-date-badge");
       if (badgeEl && b.date) {
@@ -2793,7 +2783,7 @@
 
     // Init
 
-    const ALLEN_AI_2027 = {"author": "Allen 產業觀察", "date": "2026/12/25", "title": "2027 起｜從算力建設走向 AI 應用擴散", "subtitle": "尋找下一階段市場主流候選", "intro": "過去幾年，AI 投資主要集中於算力與資料中心建設。隨著模型能力提升、推論成本下降，以及企業對效率與自動化的需求增加，AI 的商業機會有望進一步擴散至企業軟體、資安、邊緣運算、智慧製造、機器人與智慧醫療等領域。", "focus": "2027 年起，我會特別關注那些從試驗導入走向規模部署、開始產生持續收入，而且相關業務已足以帶動整體獲利成長的企業。當營運證據改善，同時出現獲利預期上修與產業相對強勢，這些族群就具備成為下一階段市場重要主流的條件。", "drivers": ["模型能力提升", "推論成本下降", "效率與自動化需求增加"], "stages": ["試驗導入", "規模部署", "持續收入"], "conditions": ["營運證據改善", "獲利預期上修", "產業相對強勢"], "footnote": "研究優先順序，非預期報酬排名；未納入即時估值。跨領域公司可重複列入，AI 業務占比仍須驗證。", "domains": [{"key": "enterprise_sw", "seq": "01 / 06", "name": "企業軟體", "sub_sector": "2027 AI應用｜企業軟體", "accent": "#0D9488", "thesis": "關注 AI 從功能升級，走向付費加購與持續收入", "warning": "軟體、代理與整合服務並存；新增 AI 功能不一定能漲價。", "sources": "gss.com.tw | systex.com | aceraeb.com | 公司公開資料", "stocks": [{"rank": "01", "code": "6752", "name": "叡揚", "market": "上櫃", "tag": "", "role": "企業軟體／知識管理", "track": "AI加購、訂閱續約"}, {"rank": "02", "code": "6214", "name": "精誠", "market": "上市", "tag": "", "role": "資料整合／AI專案", "track": "服務毛利、專案複製"}, {"rank": "03", "code": "6811", "name": "宏碁資訊", "market": "上櫃", "tag": "", "role": "雲端服務／AI導入", "track": "雲端續約、AI服務收入"}, {"rank": "04", "code": "2453", "name": "凌群", "market": "上市", "tag": "", "role": "AI平台／流程自動化", "track": "自有產品、付費客戶"}, {"rank": "05", "code": "6689", "name": "伊雲谷", "market": "上市", "tag": "", "role": "雲端AI／顧問服務", "track": "導入轉長約、獲利改善"}, {"rank": "06", "code": "2471", "name": "資通", "market": "上市", "tag": "", "role": "企業系統／產業AI", "track": "AI模組加購、維護收入"}, {"rank": "07", "code": "6741", "name": "91APP-KY", "market": "上櫃", "tag": "", "role": "零售SaaS／AI應用", "track": "客戶加購、有機成長"}, {"rank": "08", "code": "6221", "name": "晉泰", "market": "上櫃", "tag": "", "role": "雲地整合／企業知識AI", "track": "服務收入、專案毛利"}, {"rank": "09", "code": "5209", "name": "新鼎", "market": "上櫃", "tag": "", "role": "工業軟體／製程優化", "track": "平台複製、AI貢獻"}, {"rank": "10", "code": "5203", "name": "訊連", "market": "上市", "tag": "", "role": "企業視覺AI／影像軟體", "track": "企業授權、訂閱成長"}]}, {"key": "cybersecurity", "seq": "02 / 06", "name": "資安", "sub_sector": "2027 AI應用｜資安", "accent": "#2563EB", "thesis": "關注企業 AI 普及帶來的資料防護與治理需求", "warning": "自研產品、委外監控與代理商的獲利模式不同。", "sources": "acercsi.com | chtsecurity.com | cycraft.com | 公司公開資料", "stocks": [{"rank": "01", "code": "6690", "name": "安碁資訊", "market": "上櫃", "tag": "", "role": "資安監控／委外服務", "track": "新增合約、續約率"}, {"rank": "02", "code": "7765", "name": "中華資安", "market": "上市", "tag": "", "role": "監控服務／AI治理", "track": "持續收入、產品加購"}, {"rank": "03", "code": "7823", "name": "奧義賽博-KY創", "market": "上市", "tag": "", "role": "自研AI資安平台", "track": "訂閱擴張、損益平衡"}, {"rank": "04", "code": "7714", "name": "創泓科技", "market": "上櫃", "tag": "", "role": "資安代理／監控平台", "track": "服務占比、客戶擴張"}, {"rank": "05", "code": "3029", "name": "零壹", "market": "上市", "tag": "", "role": "資安代理／雲端整合", "track": "資安產品組合、毛利"}, {"rank": "06", "code": "6112", "name": "邁達特", "market": "上市", "tag": "", "role": "資安整合／雲端防護", "track": "服務附加價值、續約"}, {"rank": "07", "code": "6214", "name": "精誠", "market": "上市", "tag": "", "role": "集團資安服務／整合", "track": "服務收入、跨客戶銷售"}, {"rank": "08", "code": "2480", "name": "敦陽科", "market": "上市", "tag": "", "role": "資安整合／MDR服務", "track": "維運收入、專案毛利"}, {"rank": "09", "code": "6811", "name": "宏碁資訊", "market": "上櫃", "tag": "", "role": "雲端資安／MDR平台", "track": "託管服務、客戶續約"}, {"rank": "10", "code": "2471", "name": "資通", "market": "上市", "tag": "", "role": "資料防護／資安軟體", "track": "產品授權、企業導入"}]}, {"key": "edge_ai", "seq": "03 / 06", "name": "邊緣運算", "sub_sector": "2027 AI應用｜邊緣運算", "accent": "#7C3AED", "thesis": "關注即時推論需求，能否轉成設備升級與量產", "warning": "工業電腦不全是 AI；需區分景氣復甦與 AI 新增需求。", "sources": "advantech.com | adlinktech.com | innodisk.com | 公司公開資料", "stocks": [{"rank": "01", "code": "2395", "name": "研華", "market": "上市", "tag": "", "role": "邊緣AI平台／產業整合", "track": "設計導入、量產出貨"}, {"rank": "02", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "機器人／工業AI運算", "track": "平台出貨、獲利改善"}, {"rank": "03", "code": "6579", "name": "研揚", "market": "上市", "tag": "", "role": "嵌入式AI／邊緣系統", "track": "AI產品比重、量產案"}, {"rank": "04", "code": "8234", "name": "新漢", "market": "上櫃", "tag": "", "role": "邊緣AI／機器人控制", "track": "整合方案、量產轉換"}, {"rank": "05", "code": "5289", "name": "宜鼎", "market": "上櫃", "tag": "", "role": "工業儲存／集團AI平台", "track": "AI收入、產品組合"}, {"rank": "06", "code": "3088", "name": "艾訊", "market": "上櫃", "tag": "", "role": "邊緣AI／機器視覺平台", "track": "客戶導入、毛利率"}, {"rank": "07", "code": "2397", "name": "友通", "market": "上市", "tag": "", "role": "嵌入式平台／工業運算", "track": "設計導入、訂單回升"}, {"rank": "08", "code": "3022", "name": "威強電", "market": "上市", "tag": "", "role": "AI工業電腦／醫療運算", "track": "AI系統、產品組合"}, {"rank": "09", "code": "3479", "name": "安勤", "market": "上櫃", "tag": "", "role": "嵌入式／醫療AI平台", "track": "醫療出貨、AI導入"}, {"rank": "10", "code": "3583", "name": "融程電", "market": "上市", "tag": "", "role": "強固型電腦／邊緣AI", "track": "高階產品、客戶擴張"}]}, {"key": "smart_mfg", "seq": "04 / 06", "name": "智慧製造", "sub_sector": "2027 AI應用｜智慧製造", "accent": "#EA580C", "thesis": "關注降本、良率與缺工需求，推動工廠規模部署", "warning": "半導體擴產與 AI 應用需求可能重疊，須分辨成長來源。", "sources": "deltaww.com | mirle.com.tw | gutc.com.tw | 公司公開資料", "stocks": [{"rank": "01", "code": "2308", "name": "台達電", "market": "上市", "tag": "", "role": "控制系統／工業自動化", "track": "自動化成長、系統加值"}, {"rank": "02", "code": "2395", "name": "研華", "market": "上市", "tag": "", "role": "工業物聯網／邊緣AI", "track": "工廠導入、軟硬整合"}, {"rank": "03", "code": "2464", "name": "盟立", "market": "上市", "tag": "", "role": "廠內物流／整廠自動化", "track": "在手訂單、驗收毛利"}, {"rank": "04", "code": "6739", "name": "竹陞科技", "market": "上櫃", "tag": "", "role": "機聯網／設備監控", "track": "客戶擴廠、軟體複製"}, {"rank": "05", "code": "5209", "name": "新鼎", "market": "上櫃", "tag": "", "role": "製程控制／AI優化", "track": "平台導入、維運收入"}, {"rank": "06", "code": "2359", "name": "所羅門", "market": "上市", "tag": "", "role": "AI視覺／機器人整合", "track": "視覺訂單、業務占比"}, {"rank": "07", "code": "3455", "name": "由田", "market": "上櫃", "tag": "", "role": "機器視覺／AOI檢測", "track": "設備訂單、客戶驗收"}, {"rank": "08", "code": "3563", "name": "牧德", "market": "上市", "tag": "", "role": "PCB／載板光學檢測", "track": "高階設備、產品毛利"}, {"rank": "09", "code": "6125", "name": "廣運", "market": "上櫃", "tag": "", "role": "智慧倉儲／物流整合", "track": "專案驗收、系統獲利"}, {"rank": "10", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "工業AI運算／控制", "track": "設備導入、量產出貨"}]}, {"key": "robotics", "seq": "05 / 06", "name": "機器人", "sub_sector": "2027 AI應用｜機器人", "accent": "#059669", "thesis": "關注感知、運算、控制與傳動，從驗證走向量產", "warning": "工業機器人不等於人形機器人；送樣不等於大量營收。", "sources": "hiwin.tw | hiwinmikro.tw | chieftek.com | 公司公開資料", "stocks": [{"rank": "01", "code": "2049", "name": "上銀", "market": "上市", "tag": "", "role": "螺桿／滑軌／致動模組", "track": "量產出貨、機器人占比"}, {"rank": "02", "code": "2308", "name": "台達電", "market": "上市", "tag": "", "role": "伺服控制／機器人系統", "track": "自動化訂單、系統整合"}, {"rank": "03", "code": "2359", "name": "所羅門", "market": "上市", "tag": "", "role": "機器人視覺／辨識軟體", "track": "付費部署、重複訂單"}, {"rank": "04", "code": "4576", "name": "大銀微系統", "market": "上市", "tag": "", "role": "馬達／驅動器／定位", "track": "機器人訂單、產品組合"}, {"rank": "05", "code": "1597", "name": "直得", "market": "上市", "tag": "", "role": "微型滑軌／機械手臂", "track": "量產客戶、精密應用"}, {"rank": "06", "code": "4583", "name": "精銳", "market": "上市", "tag": "", "role": "精密減速機", "track": "機器人應用、出貨組合"}, {"rank": "07", "code": "2464", "name": "盟立", "market": "上市", "tag": "", "role": "場域整合／關節件布局", "track": "客戶驗證、量產貢獻"}, {"rank": "08", "code": "8234", "name": "新漢", "market": "上櫃", "tag": "", "role": "機器人控制／邊緣AI", "track": "控制器導入、量產案"}, {"rank": "09", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "機器人運算平台", "track": "平台採用、實際出貨"}, {"rank": "10", "code": "4540", "name": "全球傳動", "market": "上市", "tag": "", "role": "螺桿／滑軌／傳動元件", "track": "送樣轉量產、獲利改善"}]}, {"key": "smart_health", "seq": "06 / 06", "name": "智慧醫療", "sub_sector": "2027 AI應用｜智慧醫療", "accent": "#0284C7", "thesis": "關注臨床流程整合，能否形成持續付費與獲利", "warning": "大型集團多屬延伸布局，醫療 AI 未必是主要獲利來源。", "sources": "onyx-healthcare.com | ebmtech.com | miis.com.tw | 公司公開資料", "stocks": [{"rank": "01", "code": "6569", "name": "醫揚", "market": "上櫃", "tag": "專業", "role": "醫療AI運算平台", "track": "醫療AI出貨、產品毛利"}, {"rank": "02", "code": "8409", "name": "商之器", "market": "上櫃", "tag": "專業", "role": "影像系統與AI整合", "track": "付費院所、維運收入"}, {"rank": "03", "code": "6796", "name": "晉弘", "market": "上市", "tag": "專業", "role": "眼科影像與AI篩檢", "track": "認證、付費採用"}, {"rank": "04", "code": "2395", "name": "研華", "market": "上市", "tag": "平台", "role": "醫療邊緣AI", "track": "醫療設計導入、量產"}, {"rank": "05", "code": "3479", "name": "安勤", "market": "上櫃", "tag": "平台", "role": "醫療電腦與AI", "track": "醫療訂單、AI占比"}, {"rank": "06", "code": "2352", "name": "佳世達", "market": "上市", "tag": "集團", "role": "醫療設備與醫院", "track": "醫療獲利、整合效益"}, {"rank": "07", "code": "2357", "name": "華碩", "market": "上市", "tag": "集團", "role": "AICS與醫療軟體", "track": "付費院所、軟體收入"}, {"rank": "08", "code": "3022", "name": "威強電", "market": "上市", "tag": "平台", "role": "醫療AI電腦", "track": "客戶導入、量產出貨"}, {"rank": "09", "code": "2324", "name": "仁寶", "market": "上市", "tag": "集團", "role": "智慧醫院與醫療AI", "track": "商業落地、營收貢獻"}, {"rank": "10", "code": "2382", "name": "廣達", "market": "上市", "tag": "集團", "role": "智慧病房與醫療AI", "track": "導入規模、獲利貢獻"}]}]};
+    const ALLEN_AI_2027 = {"author": "2027 AI 應用觀察", "date": "2026/12/25", "title": "2027 起｜從算力建設走向 AI 應用擴散", "subtitle": "尋找下一階段市場主流候選", "intro": "過去幾年，AI 投資主要集中於算力與資料中心建設。隨著模型能力提升、推論成本下降，以及企業對效率與自動化的需求增加，AI 的商業機會有望進一步擴散至企業軟體、資安、邊緣運算、智慧製造、機器人與智慧醫療等領域。", "focus": "2027 年起，我會特別關注那些從試驗導入走向規模部署、開始產生持續收入，而且相關業務已足以帶動整體獲利成長的企業。當營運證據改善，同時出現獲利預期上修與產業相對強勢，這些族群就具備成為下一階段市場重要主流的條件。", "drivers": ["模型能力提升", "推論成本下降", "效率與自動化需求增加"], "stages": ["試驗導入", "規模部署", "持續收入"], "conditions": ["營運證據改善", "獲利預期上修", "產業相對強勢"], "footnote": "研究優先順序，非預期報酬排名；未納入即時估值。跨領域公司可重複列入，AI 業務占比仍須驗證。", "domains": [{"key": "enterprise_sw", "seq": "01 / 06", "name": "企業軟體", "sub_sector": "2027 AI應用｜企業軟體", "accent": "#0D9488", "thesis": "關注 AI 從功能升級，走向付費加購與持續收入", "warning": "軟體、代理與整合服務並存；新增 AI 功能不一定能漲價。", "sources": "gss.com.tw | systex.com | aceraeb.com | 公司公開資料", "stocks": [{"rank": "01", "code": "6752", "name": "叡揚", "market": "上櫃", "tag": "", "role": "企業軟體／知識管理", "track": "AI加購、訂閱續約"}, {"rank": "02", "code": "6214", "name": "精誠", "market": "上市", "tag": "", "role": "資料整合／AI專案", "track": "服務毛利、專案複製"}, {"rank": "03", "code": "6811", "name": "宏碁資訊", "market": "上櫃", "tag": "", "role": "雲端服務／AI導入", "track": "雲端續約、AI服務收入"}, {"rank": "04", "code": "2453", "name": "凌群", "market": "上市", "tag": "", "role": "AI平台／流程自動化", "track": "自有產品、付費客戶"}, {"rank": "05", "code": "6689", "name": "伊雲谷", "market": "上市", "tag": "", "role": "雲端AI／顧問服務", "track": "導入轉長約、獲利改善"}, {"rank": "06", "code": "2471", "name": "資通", "market": "上市", "tag": "", "role": "企業系統／產業AI", "track": "AI模組加購、維護收入"}, {"rank": "07", "code": "6741", "name": "91APP-KY", "market": "上櫃", "tag": "", "role": "零售SaaS／AI應用", "track": "客戶加購、有機成長"}, {"rank": "08", "code": "6221", "name": "晉泰", "market": "上櫃", "tag": "", "role": "雲地整合／企業知識AI", "track": "服務收入、專案毛利"}, {"rank": "09", "code": "5209", "name": "新鼎", "market": "上櫃", "tag": "", "role": "工業軟體／製程優化", "track": "平台複製、AI貢獻"}, {"rank": "10", "code": "5203", "name": "訊連", "market": "上市", "tag": "", "role": "企業視覺AI／影像軟體", "track": "企業授權、訂閱成長"}]}, {"key": "cybersecurity", "seq": "02 / 06", "name": "資安", "sub_sector": "2027 AI應用｜資安", "accent": "#2563EB", "thesis": "關注企業 AI 普及帶來的資料防護與治理需求", "warning": "自研產品、委外監控與代理商的獲利模式不同。", "sources": "acercsi.com | chtsecurity.com | cycraft.com | 公司公開資料", "stocks": [{"rank": "01", "code": "6690", "name": "安碁資訊", "market": "上櫃", "tag": "", "role": "資安監控／委外服務", "track": "新增合約、續約率"}, {"rank": "02", "code": "7765", "name": "中華資安", "market": "上市", "tag": "", "role": "監控服務／AI治理", "track": "持續收入、產品加購"}, {"rank": "03", "code": "7823", "name": "奧義賽博-KY創", "market": "上市", "tag": "", "role": "自研AI資安平台", "track": "訂閱擴張、損益平衡"}, {"rank": "04", "code": "7714", "name": "創泓科技", "market": "上櫃", "tag": "", "role": "資安代理／監控平台", "track": "服務占比、客戶擴張"}, {"rank": "05", "code": "3029", "name": "零壹", "market": "上市", "tag": "", "role": "資安代理／雲端整合", "track": "資安產品組合、毛利"}, {"rank": "06", "code": "6112", "name": "邁達特", "market": "上市", "tag": "", "role": "資安整合／雲端防護", "track": "服務附加價值、續約"}, {"rank": "07", "code": "6214", "name": "精誠", "market": "上市", "tag": "", "role": "集團資安服務／整合", "track": "服務收入、跨客戶銷售"}, {"rank": "08", "code": "2480", "name": "敦陽科", "market": "上市", "tag": "", "role": "資安整合／MDR服務", "track": "維運收入、專案毛利"}, {"rank": "09", "code": "6811", "name": "宏碁資訊", "market": "上櫃", "tag": "", "role": "雲端資安／MDR平台", "track": "託管服務、客戶續約"}, {"rank": "10", "code": "2471", "name": "資通", "market": "上市", "tag": "", "role": "資料防護／資安軟體", "track": "產品授權、企業導入"}]}, {"key": "edge_ai", "seq": "03 / 06", "name": "邊緣運算", "sub_sector": "2027 AI應用｜邊緣運算", "accent": "#7C3AED", "thesis": "關注即時推論需求，能否轉成設備升級與量產", "warning": "工業電腦不全是 AI；需區分景氣復甦與 AI 新增需求。", "sources": "advantech.com | adlinktech.com | innodisk.com | 公司公開資料", "stocks": [{"rank": "01", "code": "2395", "name": "研華", "market": "上市", "tag": "", "role": "邊緣AI平台／產業整合", "track": "設計導入、量產出貨"}, {"rank": "02", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "機器人／工業AI運算", "track": "平台出貨、獲利改善"}, {"rank": "03", "code": "6579", "name": "研揚", "market": "上市", "tag": "", "role": "嵌入式AI／邊緣系統", "track": "AI產品比重、量產案"}, {"rank": "04", "code": "8234", "name": "新漢", "market": "上櫃", "tag": "", "role": "邊緣AI／機器人控制", "track": "整合方案、量產轉換"}, {"rank": "05", "code": "5289", "name": "宜鼎", "market": "上櫃", "tag": "", "role": "工業儲存／集團AI平台", "track": "AI收入、產品組合"}, {"rank": "06", "code": "3088", "name": "艾訊", "market": "上櫃", "tag": "", "role": "邊緣AI／機器視覺平台", "track": "客戶導入、毛利率"}, {"rank": "07", "code": "2397", "name": "友通", "market": "上市", "tag": "", "role": "嵌入式平台／工業運算", "track": "設計導入、訂單回升"}, {"rank": "08", "code": "3022", "name": "威強電", "market": "上市", "tag": "", "role": "AI工業電腦／醫療運算", "track": "AI系統、產品組合"}, {"rank": "09", "code": "3479", "name": "安勤", "market": "上櫃", "tag": "", "role": "嵌入式／醫療AI平台", "track": "醫療出貨、AI導入"}, {"rank": "10", "code": "3583", "name": "融程電", "market": "上市", "tag": "", "role": "強固型電腦／邊緣AI", "track": "高階產品、客戶擴張"}]}, {"key": "smart_mfg", "seq": "04 / 06", "name": "智慧製造", "sub_sector": "2027 AI應用｜智慧製造", "accent": "#EA580C", "thesis": "關注降本、良率與缺工需求，推動工廠規模部署", "warning": "半導體擴產與 AI 應用需求可能重疊，須分辨成長來源。", "sources": "deltaww.com | mirle.com.tw | gutc.com.tw | 公司公開資料", "stocks": [{"rank": "01", "code": "2308", "name": "台達電", "market": "上市", "tag": "", "role": "控制系統／工業自動化", "track": "自動化成長、系統加值"}, {"rank": "02", "code": "2395", "name": "研華", "market": "上市", "tag": "", "role": "工業物聯網／邊緣AI", "track": "工廠導入、軟硬整合"}, {"rank": "03", "code": "2464", "name": "盟立", "market": "上市", "tag": "", "role": "廠內物流／整廠自動化", "track": "在手訂單、驗收毛利"}, {"rank": "04", "code": "6739", "name": "竹陞科技", "market": "上櫃", "tag": "", "role": "機聯網／設備監控", "track": "客戶擴廠、軟體複製"}, {"rank": "05", "code": "5209", "name": "新鼎", "market": "上櫃", "tag": "", "role": "製程控制／AI優化", "track": "平台導入、維運收入"}, {"rank": "06", "code": "2359", "name": "所羅門", "market": "上市", "tag": "", "role": "AI視覺／機器人整合", "track": "視覺訂單、業務占比"}, {"rank": "07", "code": "3455", "name": "由田", "market": "上櫃", "tag": "", "role": "機器視覺／AOI檢測", "track": "設備訂單、客戶驗收"}, {"rank": "08", "code": "3563", "name": "牧德", "market": "上市", "tag": "", "role": "PCB／載板光學檢測", "track": "高階設備、產品毛利"}, {"rank": "09", "code": "6125", "name": "廣運", "market": "上櫃", "tag": "", "role": "智慧倉儲／物流整合", "track": "專案驗收、系統獲利"}, {"rank": "10", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "工業AI運算／控制", "track": "設備導入、量產出貨"}]}, {"key": "robotics", "seq": "05 / 06", "name": "機器人", "sub_sector": "2027 AI應用｜機器人", "accent": "#059669", "thesis": "關注感知、運算、控制與傳動，從驗證走向量產", "warning": "工業機器人不等於人形機器人；送樣不等於大量營收。", "sources": "hiwin.tw | hiwinmikro.tw | chieftek.com | 公司公開資料", "stocks": [{"rank": "01", "code": "2049", "name": "上銀", "market": "上市", "tag": "", "role": "螺桿／滑軌／致動模組", "track": "量產出貨、機器人占比"}, {"rank": "02", "code": "2308", "name": "台達電", "market": "上市", "tag": "", "role": "伺服控制／機器人系統", "track": "自動化訂單、系統整合"}, {"rank": "03", "code": "2359", "name": "所羅門", "market": "上市", "tag": "", "role": "機器人視覺／辨識軟體", "track": "付費部署、重複訂單"}, {"rank": "04", "code": "4576", "name": "大銀微系統", "market": "上市", "tag": "", "role": "馬達／驅動器／定位", "track": "機器人訂單、產品組合"}, {"rank": "05", "code": "1597", "name": "直得", "market": "上市", "tag": "", "role": "微型滑軌／機械手臂", "track": "量產客戶、精密應用"}, {"rank": "06", "code": "4583", "name": "精銳", "market": "上市", "tag": "", "role": "精密減速機", "track": "機器人應用、出貨組合"}, {"rank": "07", "code": "2464", "name": "盟立", "market": "上市", "tag": "", "role": "場域整合／關節件布局", "track": "客戶驗證、量產貢獻"}, {"rank": "08", "code": "8234", "name": "新漢", "market": "上櫃", "tag": "", "role": "機器人控制／邊緣AI", "track": "控制器導入、量產案"}, {"rank": "09", "code": "6166", "name": "凌華", "market": "上市", "tag": "", "role": "機器人運算平台", "track": "平台採用、實際出貨"}, {"rank": "10", "code": "4540", "name": "全球傳動", "market": "上市", "tag": "", "role": "螺桿／滑軌／傳動元件", "track": "送樣轉量產、獲利改善"}]}, {"key": "smart_health", "seq": "06 / 06", "name": "智慧醫療", "sub_sector": "2027 AI應用｜智慧醫療", "accent": "#0284C7", "thesis": "關注臨床流程整合，能否形成持續付費與獲利", "warning": "大型集團多屬延伸布局，醫療 AI 未必是主要獲利來源。", "sources": "onyx-healthcare.com | ebmtech.com | miis.com.tw | 公司公開資料", "stocks": [{"rank": "01", "code": "6569", "name": "醫揚", "market": "上櫃", "tag": "專業", "role": "醫療AI運算平台", "track": "醫療AI出貨、產品毛利"}, {"rank": "02", "code": "8409", "name": "商之器", "market": "上櫃", "tag": "專業", "role": "影像系統與AI整合", "track": "付費院所、維運收入"}, {"rank": "03", "code": "6796", "name": "晉弘", "market": "上市", "tag": "專業", "role": "眼科影像與AI篩檢", "track": "認證、付費採用"}, {"rank": "04", "code": "2395", "name": "研華", "market": "上市", "tag": "平台", "role": "醫療邊緣AI", "track": "醫療設計導入、量產"}, {"rank": "05", "code": "3479", "name": "安勤", "market": "上櫃", "tag": "平台", "role": "醫療電腦與AI", "track": "醫療訂單、AI占比"}, {"rank": "06", "code": "2352", "name": "佳世達", "market": "上市", "tag": "集團", "role": "醫療設備與醫院", "track": "醫療獲利、整合效益"}, {"rank": "07", "code": "2357", "name": "華碩", "market": "上市", "tag": "集團", "role": "AICS與醫療軟體", "track": "付費院所、軟體收入"}, {"rank": "08", "code": "3022", "name": "威強電", "market": "上市", "tag": "平台", "role": "醫療AI電腦", "track": "客戶導入、量產出貨"}, {"rank": "09", "code": "2324", "name": "仁寶", "market": "上市", "tag": "集團", "role": "智慧醫院與醫療AI", "track": "商業落地、營收貢獻"}, {"rank": "10", "code": "2382", "name": "廣達", "market": "上市", "tag": "集團", "role": "智慧病房與醫療AI", "track": "導入規模、獲利貢獻"}]}]};
     let activeAi2027Key = "enterprise_sw";
 
     function ensureAllenTaxonomyCategory() {
@@ -2801,7 +2791,7 @@
       if (TAXONOMY.categories.some(c => c.cat_id === "⑭")) return;
       TAXONOMY.categories.push({
         cat_id: "⑭",
-        cat_name: "2027 AI 應用擴散（Allen 觀察）",
+        cat_name: "2027 AI 應用擴散",
         sub_sectors: ALLEN_AI_2027.domains.map(d => ({
           sub_sector: d.sub_sector,
           constituents: d.stocks.map(s => ({
