@@ -118,6 +118,7 @@
         <button type="button" data-tab="observer" class="nav-btn active px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">產業觀測</button>
         <button type="button" data-tab="flow" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">產業動態</button>
         <button type="button" data-tab="stocks" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">個股動態</button>
+        <button type="button" data-tab="ai2027" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">2027 AI 應用</button>
         <button type="button" data-tab="directory" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0">①～⑭ 分類</button>
         <button type="button" data-tab="watchlist" class="nav-btn px-3 py-1.5 rounded-md text-xs font-medium text-[#D8E5E9] shrink-0 flex items-center gap-1">
           自選
@@ -496,45 +497,50 @@
         </div>
       </div>
 
-      <!-- Second Control Bar (Chips + Video Trigger + Preset Switcher) -->
-      <div class="bg-white border-b border-[#E5DEC9] px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 shrink-0">
-        <div class="flex flex-wrap items-center gap-1.5 flex-1 min-w-[220px]">
+      <!-- Unified Scrollable Body (Controls + Canvas + Scrubber) for Mobile & Desktop -->
+      <div class="flex-1 overflow-y-auto custom-scroll flex flex-col">
+      <!-- Filter & Action Bar -->
+      <div class="bg-white border-b border-[#E5DEC9] px-3 sm:px-4 py-2.5 space-y-2 shrink-0">
+        <!-- Row 1: 2-Step Sector Picker + Universal Search + Video Button -->
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="cmp-cat-filter" class="text-xs bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg px-2.5 py-1.5 text-[#1F2A30] focus:outline-none focus:border-[#103744] max-w-full">
+            <option value="ALL">全部大類（①～⑭）</option>
+          </select>
+          <select id="cmp-preset-select" class="text-xs bg-[#FAF6EE] border border-[#D8CEB8] rounded-lg px-2.5 py-1.5 text-[#1F2A30] focus:outline-none focus:border-[#103744] max-w-full sm:max-w-[260px]">
+            <option value="robot_motion">機器人｜傳動與精密運動</option>
+            <option value="netcom_wifi">網通設備（WiFi、寬頻、交換器）</option>
+          </select>
+          <div class="relative flex-1 min-w-[200px]">
+            <input id="cmp-stock-search" type="text" autocomplete="off" placeholder="🔍 搜尋個股或細產業（如 2330、台達電、機器人）..." class="text-xs bg-white border border-[#D8CEB8] rounded-lg px-3 py-1.5 w-full text-[#1F2A30] focus:outline-none focus:border-[#103744]" />
+            <div id="cmp-stock-dropdown" class="hidden absolute left-0 sm:left-auto sm:right-0 top-full mt-1 z-30 w-full sm:w-80 max-h-64 overflow-y-auto bg-white border border-[#D8CEB8] rounded-xl shadow-xl py-1 text-xs"></div>
+          </div>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button id="btn-play-video" type="button" class="inline-flex items-center gap-1.5 text-xs px-3.5 py-1.5 rounded-lg bg-[#103744] hover:bg-[#194A5A] text-[#FAF6EE] font-semibold shadow-sm transition">
+              <span id="btn-play-video-icon">▶</span>
+              <span id="btn-play-video-text">播放 / 錄製影片</span>
+            </button>
+            <a id="btn-download-video" href="#" download="trend_race.mp4" class="hidden inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-lg bg-[#C83E37] hover:bg-[#A9322C] text-white font-semibold shadow-sm transition">
+              <span>⬇</span><span id="btn-download-video-text">下載影片</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Row 2: Active Chips + Quick Toggles + Clear Button -->
+        <div class="flex flex-wrap items-center gap-1.5">
           <div id="cmp-chips" class="flex flex-wrap items-center gap-1.5"></div>
+          <button id="btn-cmp-clear" type="button" class="text-[11px] px-2 py-0.5 rounded-full border border-[#D8CEB8] text-[#667278] hover:text-[#C83E37] hover:border-[#C83E37] transition" title="清空目前個股，從空白自行挑選">清空個股</button>
           <span class="text-[#D8CEB8] mx-0.5">|</span>
-          <button id="cmp-toggle-avg" type="button" class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#103744] bg-[#103744] text-[#FAF6EE] font-medium transition">
+          <button id="cmp-toggle-avg" type="button" class="inline-flex items-center gap-1 text-[11px] sm:text-xs px-2.5 py-1 rounded-full border border-[#103744] bg-[#103744] text-[#FAF6EE] font-medium transition">
             <span class="w-2 h-2 rounded-full bg-[#E6C27A]"></span>族群平均
           </button>
-          <button id="cmp-toggle-taiex" type="button" class="inline-flex items-center gap-1.5 text-xs px-2.5 py-1 rounded-full border border-[#5B666C] bg-[#F4F2EC] text-[#1F2A30] font-medium transition">
+          <button id="cmp-toggle-taiex" type="button" class="inline-flex items-center gap-1 text-[11px] sm:text-xs px-2.5 py-1 rounded-full border border-[#5B666C] bg-[#F4F2EC] text-[#1F2A30] font-medium transition">
             <span class="w-2 h-2 rounded-full bg-[#4B5563]"></span>加權指數
           </button>
         </div>
-
-        <div class="flex flex-wrap items-center gap-2 shrink-0">
-          <select id="cmp-preset-select" class="text-xs bg-[#FAF6EE] border border-[#D8CEB8] rounded-full px-3 py-1.5 text-[#1F2A30] focus:outline-none focus:border-[#103744]">
-            <option value="robot_motion">族群：機器人｜傳動與精密運動（11/26～12/21）</option>
-            <option value="netcom_wifi">族群：網通設備（WiFi、寬頻、交換器）（12/09～12/21）</option>
-          </select>
-          <select id="cmp-add-sector" class="text-xs bg-white border border-[#D8CEB8] rounded-full px-2.5 py-1.5 text-[#1F2A30] focus:outline-none focus:border-[#103744]">
-            <option value="">＋ 加入其他族群比較</option>
-            <option value="robot_motion">加入：機器人｜傳動與精密運動（族群平均）</option>
-            <option value="netcom_wifi">加入：網通設備（族群平均）</option>
-          </select>
-          <div class="relative">
-            <input id="cmp-stock-search" type="text" autocomplete="off" placeholder="＋ 輸入股號或名稱加入個股..." class="text-xs bg-white border border-[#D8CEB8] rounded-full px-3 py-1.5 w-48 sm:w-52 text-[#1F2A30] focus:outline-none focus:border-[#103744]" />
-            <div id="cmp-stock-dropdown" class="hidden absolute right-0 top-full mt-1 z-30 w-72 max-h-64 overflow-y-auto bg-white border border-[#D8CEB8] rounded-xl shadow-xl py-1 text-xs"></div>
-          </div>
-          <button id="btn-play-video" type="button" class="inline-flex items-center gap-1.5 text-xs px-3.5 py-1.5 rounded-full bg-[#103744] hover:bg-[#194A5A] text-[#FAF6EE] font-semibold shadow-sm transition">
-            <span id="btn-play-video-icon">▶</span>
-            <span id="btn-play-video-text">產生影片</span>
-          </button>
-          <a id="btn-download-video" href="#" download="trend_race.webm" class="hidden inline-flex items-center gap-1.5 text-xs px-3.5 py-1.5 rounded-full bg-[#C83E37] hover:bg-[#A9322C] text-white font-semibold shadow-sm transition">
-            <span>⬇</span><span id="btn-download-video-text">下載影片</span>
-          </a>
-        </div>
       </div>
 
-      <!-- Main Chart / Video Canvas Stage -->
-      <div class="flex-1 overflow-y-auto px-3 sm:px-4 py-3 space-y-2.5">
+            <!-- Main Chart / Video Canvas Stage -->
+      <div class="px-3 sm:px-4 py-3 space-y-2.5">
         <div class="relative bg-white rounded-xl border border-[#E5DEC9] shadow-sm overflow-hidden">
           <div id="cmp-video-status" class="hidden absolute top-3 left-3 z-10 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#103744]/90 text-[#FAF6EE] text-xs font-medium shadow">
             <span id="cmp-rec-dot" class="w-2 h-2 rounded-full bg-[#E15249] animate-pulse"></span>
@@ -564,6 +570,7 @@
             本預覽內建兩組 2026/11～12 月真實逐日累積數據供體驗「比較圖」與「▶ 產生影片（瀏覽器端即時錄製下載）」；部署至 GitHub 後，130 細產業與 665 檔台股皆會由每日排程自動補齊歷史序列。
           </p>
         </div>
+      </div>
       </div>
     </div>
   </div>
@@ -2042,8 +2049,9 @@
         topOffset = bannerH + 26;
       }
 
-      const padL = isVideo ? 78 : 64;
-      const padR = isVideo ? 236 : 206;
+      const isNarrow = !isVideo && W < 560;
+      const padL = isVideo ? 78 : (isNarrow ? 44 : 64);
+      const padR = isVideo ? 236 : (isNarrow ? 128 : 206);
       const padT = topOffset;
       const padB = isVideo ? 56 : 44;
       const plotW = W - padL - padR;
@@ -2379,7 +2387,7 @@
       }
       cmpState.isAnimating = false;
       document.getElementById("btn-play-video-icon").textContent = "▶";
-      document.getElementById("btn-play-video-text").textContent = "產生影片";
+      document.getElementById("btn-play-video-text").textContent = "播放 / 錄製影片";
       document.getElementById("cmp-video-status").classList.add("hidden");
     }
 
@@ -2453,7 +2461,7 @@
             dlBtn.classList.remove("hidden");
             showToast(`趨勢路徑影片錄製完成（.${ext}），請點擊「下載影片」儲存`);
           };
-          cmpState.mediaRecorder.start();
+          cmpState.mediaRecorder.start(250);
         } catch (err) {
           canRecord = false;
           console.warn("MediaRecorder unavailable:", err);
@@ -2461,7 +2469,8 @@
       }
 
       const totalSteps = Math.max(1, data.dates.length - 1);
-      const msPerDay = Math.max(380, Math.min(650, Math.round(7500 / totalSteps)));
+      canvas.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      const msPerDay = Math.max(120, Math.min(480, Math.round(8000 / totalSteps)));
       const animDuration = totalSteps * msPerDay;
       const holdDuration = 1400;
       const startTime = performance.now();
@@ -2511,7 +2520,7 @@
             cmpState.mediaRecorder.stop();
           }
           document.getElementById("btn-play-video-icon").textContent = "▶";
-          document.getElementById("btn-play-video-text").textContent = "重新產生影片";
+          document.getElementById("btn-play-video-text").textContent = "重新播放 / 錄製";
           statusEl.classList.add("hidden");
         }
       }
@@ -2656,21 +2665,6 @@
       }
     });
 
-    // Add Sector Average to Comparison
-    document.getElementById("cmp-add-sector").addEventListener("change", e => {
-      const pkey = e.target.value;
-      e.target.value = "";
-      if (!pkey || !COMPARE_PRESETS[pkey]) return;
-      const targetPreset = COMPARE_PRESETS[pkey];
-      const dateMap = getPresetAvgDateMap(pkey);
-      addExtraItemToCompare({
-        id: `__SEC_${pkey}__`,
-        name: `${targetPreset.title.split("（")[0]}（平均）`,
-        color: pkey === "netcom_wifi" ? "#0D9488" : "#B45309",
-        kind: "sector",
-        dateMap
-      });
-    });
 
     // Searchable Add Stock Input + Autocomplete Dropdown
     const cmpSearchInput = document.getElementById("cmp-stock-search");
@@ -2788,10 +2782,10 @@
 
     function ensureAllenTaxonomyCategory() {
       if (!TAXONOMY || !Array.isArray(TAXONOMY.categories)) return;
-      if (TAXONOMY.categories.some(c => c.cat_id === "⑭")) return;
+      if (TAXONOMY.categories.some(c => (c.category_id || c.cat_id) === "⑭")) return;
       TAXONOMY.categories.push({
-        cat_id: "⑭",
-        cat_name: "2027 AI 應用擴散",
+        category_id: "⑭",
+        category_name: "2027 AI 應用擴散",
         sub_sectors: ALLEN_AI_2027.domains.map(d => ({
           sub_sector: d.sub_sector,
           constituents: d.stocks.map(s => ({
@@ -2963,7 +2957,7 @@
               market: String(c.market || "上市").trim()
             }))
           }));
-          return { cat_id, cat_name, sub_sectors };
+          return { category_id: cat_id, category_name: cat_name, sub_sectors };
         });
         return { categories };
       }
@@ -3085,6 +3079,7 @@
         const preferred = Object.keys(COMPARE_PRESETS).find(k => k.includes("機器人｜傳動與精密運動")) || firstKey;
         cmpState.presetKey = preferred;
         presetSel.value = preferred;
+        if (typeof populateCmpCatAndPresets === "function") populateCmpCatAndPresets("ALL");
       }
 
       const footerNote = document.getElementById("cmp-footer-note");
@@ -3145,6 +3140,190 @@
       }
     }
     loadRemoteData();
+  
+    // ==================== ENHANCED 2-STEP SECTOR FILTER & UNIFIED SEARCH ====================
+    function populateCmpCatAndPresets(selectedCatId) {
+      const catSel = document.getElementById("cmp-cat-filter");
+      const presetSel = document.getElementById("cmp-preset-select");
+      if (!catSel || !presetSel) return;
+
+      const cats = (TAXONOMY && Array.isArray(TAXONOMY.categories)) ? TAXONOMY.categories : [];
+      if (catSel.options.length <= 1 && cats.length > 0) {
+        catSel.innerHTML = `<option value="ALL">全部大類（${cats.length} 類）</option>` +
+          cats.map(c => { const cid = c.category_id || c.cat_id || ""; const cname = c.category_name || c.cat_name || ""; return `<option value="${cid}">${cid} ${cname}</option>`; }).join("");
+      }
+
+      const activeCat = selectedCatId || catSel.value || "ALL";
+      const allowedTitles = new Set();
+      if (activeCat !== "ALL") {
+        const foundCat = cats.find(c => (c.category_id || c.cat_id) === activeCat);
+        if (foundCat) {
+          (foundCat.sub_sectors || []).forEach(sub => allowedTitles.add(sub.sub_sector));
+        }
+      }
+
+      const entries = Object.entries(COMPARE_PRESETS).filter(([k, p]) => {
+        if (activeCat === "ALL") return true;
+        return allowedTitles.has(p.title);
+      });
+
+      if (entries.length === 0) {
+        presetSel.innerHTML = `<option value="">（此大類尚無逐日資料，請先跑排程）</option>`;
+        return;
+      }
+
+      presetSel.innerHTML = entries.map(([k, p]) => `<option value="${k}">${p.title}</option>`).join("");
+      if (entries.some(([k]) => k === cmpState.presetKey)) {
+        presetSel.value = cmpState.presetKey;
+      } else {
+        presetSel.value = entries[0][0];
+      }
+    }
+
+    // Override dropdown rendering to search BOTH sub-sectors AND stocks cleanly
+    const _cmpSearchInput = document.getElementById("cmp-stock-search");
+    const _cmpSearchDrop = document.getElementById("cmp-stock-dropdown");
+    const _cmpCatFilter = document.getElementById("cmp-cat-filter");
+    const _cmpClearBtn = document.getElementById("btn-cmp-clear");
+
+    if (_cmpCatFilter) {
+      _cmpCatFilter.addEventListener("change", () => {
+        populateCmpCatAndPresets(_cmpCatFilter.value);
+        const presetSel = document.getElementById("cmp-preset-select");
+        if (presetSel && presetSel.value && COMPARE_PRESETS[presetSel.value]) {
+          stopCompareVideo();
+          openCompareModal(presetSel.value);
+        }
+      });
+    }
+
+    if (_cmpClearBtn) {
+      _cmpClearBtn.addEventListener("click", () => {
+        stopCompareVideo();
+        const preset = getCmpPreset();
+        preset.series.forEach(item => cmpState.removedIds.add(item.id));
+        cmpState.extraItems = [];
+        cmpState.showAvg = false;
+        cmpState.showTaiex = true;
+        renderCompareControls();
+        renderCompareChart();
+        showToast("已清空個股，請直接從搜尋框輸入股號或名稱加入比較");
+      });
+    }
+
+    function renderUnifiedCmpSearch(query) {
+      if (!_cmpSearchDrop) return;
+      const q = (query || "").trim().toLowerCase();
+
+      // 1. Match sub-sectors in COMPARE_PRESETS
+      const matchedSectors = Object.entries(COMPARE_PRESETS)
+        .filter(([k, p]) => !q || p.title.toLowerCase().includes(q))
+        .slice(0, q ? 8 : 4);
+
+      // 2. Match stocks
+      const allStocks = getAllTaxonomyStocksFlat();
+      const matchedStocks = allStocks
+        .filter(st => !q || st.ticker.toLowerCase().includes(q) || st.name.toLowerCase().includes(q) || st.sub_sector.toLowerCase().includes(q))
+        .sort((a, b) => (b.hasDaily ? 1 : 0) - (a.hasDaily ? 1 : 0))
+        .slice(0, 18);
+
+      let html = "";
+      if (matchedSectors.length > 0) {
+        html += `<div class="px-3 py-1 text-[10px] font-semibold text-[#5B666C] bg-[#FAF6EE] border-b border-[#EFE9DB]">細產業族群（切換或疊加平均線）</div>`;
+        html += matchedSectors.map(([pkey, p]) => `
+          <div class="px-3 py-1.5 hover:bg-[#FAF6EE] flex items-center justify-between gap-2 border-b border-[#F6F1E6]">
+            <span class="font-medium text-[#103744] truncate">${p.title}</span>
+            <div class="flex items-center gap-1 shrink-0">
+              <button type="button" data-uni-switch-sector="${pkey}" class="px-2 py-0.5 rounded bg-[#103744] text-white text-[10px] hover:bg-[#194A5A]">切換</button>
+              <button type="button" data-uni-add-sector="${pkey}" class="px-2 py-0.5 rounded border border-[#103744] text-[#103744] text-[10px] hover:bg-[#E8F1F3]">＋疊加</button>
+            </div>
+          </div>`).join("");
+      }
+
+      if (matchedStocks.length > 0) {
+        html += `<div class="px-3 py-1 text-[10px] font-semibold text-[#5B666C] bg-[#FAF6EE] border-b border-[#EFE9DB]">個股（點擊直接加入曲線）</div>`;
+        html += matchedStocks.map(st => `
+          <button type="button" data-uni-add-stock="${st.ticker}" class="w-full text-left px-3 py-1.5 hover:bg-[#FAF6EE] flex items-center justify-between gap-2 border-b border-[#F6F1E6]">
+            <div class="min-w-0">
+              <span class="font-mono font-semibold text-[#103744]">${st.ticker}</span>
+              <span class="font-medium text-[#1F2A30] ml-1">${st.name}</span>
+              <div class="text-[10px] text-[#7D888E] truncate">${st.sub_sector}</div>
+            </div>
+            <span class="shrink-0 text-[10px] px-1.5 py-0.5 rounded ${st.hasDaily ? 'bg-[#E6F4F1] text-[#0F766E] font-medium' : 'bg-[#F3EFE6] text-[#8C8474]'}">${st.hasDaily ? '＋加入' : '待排程'}</span>
+          </button>`).join("");
+      }
+
+      if (!html) {
+        html = `<div class="px-3 py-3 text-center text-[#7D888E]">找不到符合「${query}」的個股或細產業</div>`;
+      }
+      _cmpSearchDrop.innerHTML = html;
+      _cmpSearchDrop.classList.remove("hidden");
+    }
+
+    if (_cmpSearchInput && _cmpSearchDrop) {
+      // Clone to replace old listeners cleanly
+      const newInput = _cmpSearchInput.cloneNode(true);
+      _cmpSearchInput.parentNode.replaceChild(newInput, _cmpSearchInput);
+      newInput.addEventListener("focus", () => renderUnifiedCmpSearch(newInput.value));
+      newInput.addEventListener("input", () => renderUnifiedCmpSearch(newInput.value));
+
+      _cmpSearchDrop.addEventListener("click", e => {
+        const swBtn = e.target.closest("[data-uni-switch-sector]");
+        if (swBtn) {
+          stopCompareVideo();
+          openCompareModal(swBtn.dataset.uniSwitchSector);
+          _cmpSearchDrop.classList.add("hidden");
+          newInput.value = "";
+          return;
+        }
+        const addSecBtn = e.target.closest("[data-uni-add-sector]");
+        if (addSecBtn) {
+          const pkey = addSecBtn.dataset.uniAddSector;
+          const p = COMPARE_PRESETS[pkey];
+          const dm = getPresetAvgDateMap(pkey);
+          if (p && dm) {
+            addExtraItemToCompare({
+              id: "SEC_" + pkey,
+              name: p.title + "（平均）",
+              color: EXTRA_PALETTE[(cmpState.extraItems.length + 3) % EXTRA_PALETTE.length],
+              kind: "sector",
+              dateMap: dm
+            });
+          }
+          _cmpSearchDrop.classList.add("hidden");
+          newInput.value = "";
+          return;
+        }
+        const addStBtn = e.target.closest("[data-uni-add-stock]");
+        if (addStBtn) {
+          const tk = addStBtn.dataset.uniAddStock;
+          const g = GROUNDED_DAILY_MAP[tk];
+          if (g) {
+            addExtraItemToCompare({
+              id: g.id,
+              name: g.name,
+              color: g.color || EXTRA_PALETTE[cmpState.extraItems.length % EXTRA_PALETTE.length],
+              kind: "stock",
+              dateMap: g.dateMap
+            });
+          } else {
+            showToast(`「${tk}」尚未取得 60 日逐日歷史，請確認 GitHub Actions 排程已完成更新`);
+          }
+          _cmpSearchDrop.classList.add("hidden");
+          newInput.value = "";
+        }
+      });
+    }
+
+    // Hook populateCmpCatAndPresets into openCompareModal
+    const _origOpenCompareModal = openCompareModal;
+    openCompareModal = function(presetKey) {
+      populateCmpCatAndPresets();
+      _origOpenCompareModal(presetKey);
+      const sel = document.getElementById("cmp-preset-select");
+      if (sel && cmpState.presetKey) sel.value = cmpState.presetKey;
+    };
+    populateCmpCatAndPresets();
   </script>
 </body>
 </html>
