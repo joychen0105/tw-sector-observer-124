@@ -2,9 +2,10 @@ name: Daily Taiwan Stock Update (124 Sectors + 60D History)
 
 on:
   schedule:
-    # 台灣時間 (UTC+8) 週一至週五 16:00 與 16:40 各執行一次
-    - cron: "0 8 * * 1-5"
-    - cron: "40 8 * * 1-5"
+    # 台灣時間 (UTC+8) 週一至週五 16:20 執行
+    - cron: "20 8 * * 1-5"
+    # 若想保留 16:40 再跑一次當備援，把下面這行的 # 刪掉即可
+    # - cron: "40 8 * * 1-5"
   workflow_dispatch:
     inputs:
       backfill_days:
